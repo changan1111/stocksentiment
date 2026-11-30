@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-11-27T21:47:45.930318+00:00",
+  "fetchedAt": "2026-11-30T12:53:42.341257+00:00",
   "tickerCount": 32,
   "articleCount": 87,
   "overview": {
     "positive": 14,
-    "negative": 0,
-    "neutral": 73
+    "negative": 1,
+    "neutral": 72
   },
   "stocks": [
     {
@@ -13,17 +13,6 @@
       "name": "Jupiter Wagons",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Railway stock Jupiter Wagons shares fall 7.5% after 29% surge in 2 days post Woojin JV: Should you buy the multibagger?",
-          "summary": "Jupiter Wagons shares fell 7.5% on Friday as investors booked profits after a 29% rally in 2 sessions, sparked by its joint venture with South Korea’s Woojin Industrial Systems. Jupiter Wagons will own 80% of the venture, which plans to manufacture m…",
-          "link": "https://www.livemint.com/market/stock-market-news/railway-stock-jupiter-wagons-shares-fall-7-5-after-29-surge-in-2-days-post-woojin-jv-should-you-buy-the-multibagger-11795760304111.html",
-          "source": "livemint",
-          "pubDate": "2026-11-27T12:06:54+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 0.6
-          }
-        },
         {
           "title": "[NSE] Press Release",
           "summary": "Jupiter Wagons Limited has informed the Exchange regarding a press release dated November 23, 2026, titled \"Jupiter Wagons to manufacture metro trains and propulsion systems in India through joint ven",
@@ -255,13 +244,13 @@
       "articles": [
         {
           "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated November 26, 2026, titled \"Coforge EvolveOps.AI Wins  AI Platforms, Infrastructure & Developer Tools  Award at ET s Most Innov",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated November 30, 2026, titled \"Coforge Achieves AWS Forward Deployed Engineering Competency\".",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-26T13:11:46+00:00",
+          "pubDate": "2026-11-30T11:20:13+00:00",
           "sentiment": {
-            "label": "Positive",
-            "score": 1.0
+            "label": "Neutral",
+            "score": 0
           }
         },
         {
@@ -281,17 +270,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-24T18:33:09+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] ESOP/ESOS/ESPS",
-          "summary": "Coforge Limited has informed the Exchange regarding Allotment of 47824  Shares.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-21T21:23:04+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -357,10 +335,10 @@
       "articles": [
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Redtape Limited has informed the Exchange about Transcript",
+          "summary": "Redtape Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-12T17:03:11+00:00",
+          "pubDate": "2026-11-28T16:56:39+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -383,17 +361,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-04T19:27:13+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "Redtape Limited has informed the Exchange regarding a press release dated November 04, 2026, titled \"Press Release-Financial Results for the 2nd Quarter and Half Year ended September 30, 2026\".",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-04T18:41:44+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -454,6 +421,17 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
+          }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -516,10 +494,10 @@
       "articles": [
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet  Outcome",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-27T14:18:49+00:00",
+          "pubDate": "2026-11-29T13:27:53+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -584,6 +562,17 @@
       "name": "E2E Networks",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Bagging/Receiving of orders/contracts",
+          "summary": "E2E Networks Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-11-28T12:47:52+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Investor Presentation",
           "summary": "E2E Networks Limited has informed the Exchange about Investor Presentation",
@@ -705,6 +694,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Disclosure under Regulation 30 of SEBI (LODR), Reg 2015 - Imposition of Fines by NSE and BSE",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-11-28T12:07:14+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Garden Reach Shipbuilders & Engineers Limited has informed the Exchange about Transcript",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -721,17 +721,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-11T17:37:35+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Integrated Filing- Financial",
-          "summary": "Unaudited Financial Results along with the Limited Review Report for the Quarter and Half Year Ended 30th September, 2026.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-11T15:36:49+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -813,6 +802,17 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Rumour Verification - Regulation 30(11)",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-11-30T16:38:17+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Bagging/Receiving of orders/contracts",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
