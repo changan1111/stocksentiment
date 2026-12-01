@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-11-30T12:53:42.341257+00:00",
+  "fetchedAt": "2026-12-01T03:30:21.172443+00:00",
   "tickerCount": 32,
-  "articleCount": 87,
+  "articleCount": 89,
   "overview": {
-    "positive": 14,
+    "positive": 16,
     "negative": 1,
     "neutral": 72
   },
@@ -242,6 +242,17 @@
       "name": "Coforge",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
+          "summary": "Stocks to buy today: Shrikant Chouhan of Kotak Neo has shared a bullish view on two stocks -- ITC Ltd and Coforge.",
+          "link": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html",
+          "source": "business-standard",
+          "pubDate": "2026-12-01T07:52:35+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Press Release",
           "summary": "Coforge Limited has informed the Exchange regarding a press release dated November 30, 2026, titled \"Coforge Achieves AWS Forward Deployed Engineering Competency\".",
@@ -625,6 +636,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Rescission/termination(s)",
+          "summary": "In continuation to the intimation dated October 29, 2026, EPACK Durable Limited hereby informs the Exchange about completion of sale of stake in Epavo Electricals Private Limited and termination of Jo",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-11-30T21:39:09+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Spurt in Volume",
           "summary": "Significant increase in volume has been observed in EPACK Durable Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market p",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -633,17 +655,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Rescission/termination(s)",
-          "summary": "EPACK Durable Limited has informed the Exchange about Rescission/termination(s)",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-05T17:26:28+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         },
         {
@@ -802,6 +813,17 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Stock Radar: JSW Infrastructure breaks out from downward sloping trendline; time to buy?",
+          "summary": "JSW Infrastructure Ltd has recently experienced a breakout from a downward trendline, showing potential for further gains. The stock may retest its 52-week high and approach Rs 400 in the coming weeks. Investors are advised to accumulate shares gradu…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-jsw-infrastructure-breaks-out-from-downward-sloping-trendline-time-to-buy/articleshow/136295477.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-01T05:00:00+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Rumour Verification - Regulation 30(11)",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
