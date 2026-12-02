@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-01T03:30:21.172443+00:00",
+  "fetchedAt": "2026-12-02T06:30:03.760979+00:00",
   "tickerCount": 32,
-  "articleCount": 89,
+  "articleCount": 86,
   "overview": {
-    "positive": 16,
-    "negative": 1,
-    "neutral": 72
+    "positive": 17,
+    "negative": 2,
+    "neutral": 67
   },
   "stocks": [
     {
@@ -83,6 +83,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Activation of Comprehensive Annual Maintenance Contract for Pune Metro Rail Project",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-01T21:25:18+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Press Release",
           "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated November 23, 2026, titled \"Titagarh Rail Systems bags new order from JSW for 181 BFNSM1 wagons and 3 BVCM wagons",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -123,6 +134,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Acquisition",
+          "summary": "AXISCADES Technologies Limited has informed the Exchange about Acquisition",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-01T12:21:19+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "AXISCADES Technologies Limited has informed the Exchange about General Updates",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -131,17 +153,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Acquisition",
-          "summary": "AXISCADES Technologies Limited has informed the Exchange about Acquisition",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-24T14:15:01+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -243,25 +254,14 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
-          "summary": "Stocks to buy today: Shrikant Chouhan of Kotak Neo has shared a bullish view on two stocks -- ITC Ltd and Coforge.",
-          "link": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-01T07:52:35+05:30",
+          "title": "[NSE] Press Release",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \" Coforge launches an Agent Development Lifecycle (ADLC) Platform Powered by Nuuron that takes Enter",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-02T11:33:02+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated November 30, 2026, titled \"Coforge Achieves AWS Forward Deployed Engineering Competency\".",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-30T11:20:13+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         },
         {
@@ -274,17 +274,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Copy of Newspaper Publication",
-          "summary": "Coforge Limited has informed the Exchange about Copy of Newspaper Publication",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-24T18:33:09+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -293,6 +282,17 @@
       "name": "Persistent Systems",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Press Release",
+          "summary": "Persistent Systems Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Found",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-01T13:35:40+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] General Updates",
           "summary": "Persistent Systems Limited has informed the Exchange about General Updates",
@@ -321,17 +321,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-04T15:09:23+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Committee Meeting Updates",
-          "summary": "Persistent Systems Limited has informed the Exchange regarding Outcome of Committee Meeting held on November 04, 2026.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-04T15:04:42+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -505,21 +494,10 @@
       "articles": [
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-29T13:27:53+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Appointment",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Appointment of Ms Aruna Jayanthi (DIN: 00817860) as Other of the company w.e.f. November 24, 2026.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-24T15:04:54+00:00",
+          "pubDate": "2026-12-01T18:20:28+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -540,10 +518,10 @@
       "articles": [
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Tata Technologies Limited has informed the Exchange about Link of Recording",
+          "summary": "Tata Technologies Limited has informed the Exchange about meeting of Analysts / Institutional Investors scheduled on December 7, 2026 and December 8, 2026 at Singapore",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-20T09:58:06+00:00",
+          "pubDate": "2026-12-01T14:22:25+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -775,13 +753,13 @@
       "articles": [
         {
           "title": "[NSE] General Updates",
-          "summary": "IKIO Technologies Limited has informed the Exchange about Investors/Analysts meet   Outcome dated November 26, 2026.",
+          "summary": "IKIO Technologies Limited has informed the Exchange about Intimation of Schedule of Analyst/Institutional Investor Meetings under the SEBI (LODR), Regulations 2015 on 04th December, 2026.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-26T18:06:08+00:00",
+          "pubDate": "2026-12-01T17:24:23+00:00",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0
+            "label": "Negative",
+            "score": -1.0
           }
         },
         {
@@ -814,14 +792,25 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Stock Radar: JSW Infrastructure breaks out from downward sloping trendline; time to buy?",
-          "summary": "JSW Infrastructure Ltd has recently experienced a breakout from a downward trendline, showing potential for further gains. The stock may retest its 52-week high and approach Rs 400 in the coming weeks. Investors are advised to accumulate shares gradu…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-jsw-infrastructure-breaks-out-from-downward-sloping-trendline-time-to-buy/articleshow/136295477.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-01T05:00:00+05:30",
+          "title": "[NSE] Credit Rating",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about Credit Rating",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-01T19:21:39+00:00",
           "sentiment": {
-            "label": "Positive",
-            "score": 1.0
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "[NSE] General Updates",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about ESG rating by NSE Sustainability Ratings & Analytics Limited",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-01T18:23:48+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
           }
         },
         {
@@ -852,28 +841,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-13T17:02:46+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "JSW Infrastructure Limited has informed the Exchange about Schedule of Institutional Investors meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-12T11:55:31+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Updates",
-          "summary": "JSW Infrastructure Limited has informed the Exchange regarding change in Corporate Office Address of Registrar and Share Transfer Agent of the Company",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-11T12:06:20+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -923,6 +890,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Netweb Technologies India Limited has informed the Exchange about General Updates - ESG Rating",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-01T11:59:22+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Product launch",
           "summary": "Netweb Technologies India Limited has informed the Exchange about Product launch",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -950,17 +928,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-16T15:29:40+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Monitoring Agency Report",
-          "summary": "Monitoring Agency report for the quarter ended 30th September 2026",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-10-27T17:21:06+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
