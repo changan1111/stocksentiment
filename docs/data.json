@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-04T17:41:59.143744+00:00",
+  "fetchedAt": "2026-12-07T12:37:07.420838+00:00",
   "tickerCount": 32,
-  "articleCount": 89,
+  "articleCount": 96,
   "overview": {
-    "positive": 19,
-    "negative": 3,
-    "neutral": 67
+    "positive": 24,
+    "negative": 4,
+    "neutral": 68
   },
   "stocks": [
     {
@@ -254,22 +254,77 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 04, 2026, titled \" Coforge wins  Excellence in Exports Growth   Services  Award at Dun & Bradstreet India s Top 500 V",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-04T11:58:05+00:00",
+          "title": "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
+          "summary": "Six BSE 100 stocks, including Divis Laboratories, Coforge and HAL, hit fresh 52-week highs as Sensex rallied. Divis Laboratories led the gains, rising nearly 25% in a month.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-07T17:30:48+05:30",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
           }
         },
         {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Coforge Limited has informed the Exchange about Schedule of meet",
+          "title": "[NSE] Press Release",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"\"Coforge launches Cereleon, an AI-Native Engineering Organization to Scale Enterprise Transformatio",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-25T15:19:16+00:00",
+          "pubDate": "2026-12-07T11:21:48+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "IT gains amid AI pains! Infosys, TCS, Coforge, other stocks jump up to 6% as AI worries mount after Nvidia’s delayed filing",
+          "summary": "Indian IT stocks rallied on Monday, lifting the Nifty IT index around 5%, as global concerns over artificial intelligence and Nvidia’s delayed quarterly filings weighed on technology sentiment. Investors are increasingly viewing Indian IT companies a…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-gains-amid-ai-pains-infosys-tcs-ltm-other-stocks-jump-up-to-5-as-ai-worries-grow-louder-after-nvidias-delayed-filing/articleshow/136517755.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-07T12:20:12+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "Nifty outlook positive; dips to offer buying opportunities: Analysts",
+          "summary": "Nifty shows a positive technical outlook as analysts advise buying on declines and support levels. A decisive breakout above 26,000 could attract fresh buying and trigger potential upward movement. Key stocks such as Coforge, HUL, and HCL Technologie…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-outlook-positive-buy-on-dips-as-25500-support-holds/articleshow/136511186.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-07T05:44:26+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "[NSE] Shareholders meeting",
+          "summary": "Coforge Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-06T23:59:51+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "[NSE] Trading Window",
+          "summary": "Coforge Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-05T11:24:03+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
+          "title": "[NSE] ESOP/ESOS/ESPS",
+          "summary": "Coforge Limited has informed the Exchange regarding Grant of Options under ESOP 2005",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-05T09:54:10+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -563,6 +618,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Shareholders meeting",
+          "summary": "E2E Networks Limited has informed the Exchange regarding Notice of Postal Ballot",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-07T15:49:11+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Bagging/Receiving of orders/contracts",
           "summary": "E2E Networks Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -601,17 +667,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-20T18:13:43+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] ESOP/ESOS/ESPS",
-          "summary": "E2E Networks Limited has informed the Exchange regarding Grant of 78564  Options.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-16T13:25:30+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -665,22 +720,22 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Electronics Mart India Limited has informed the Exchange about the detailed information on the incorporation of Joint-Venture/Associate Company - BYSK Retail Private Limited and the investment made th",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-07T13:38:47+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Electronics Mart India Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-27T14:24:48+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "Electronics Mart India Limited has informed the Exchange about the incorporation of a Joint Venture/Associate Company.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-25T15:38:32+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -693,17 +748,6 @@
       "name": "Garden Reach Shipbuilders",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Looking to buy defence stocks? Phillip Capital picks HAL, BEL, BDL, GRSE as top bets; which stock offers 57% upside?",
-          "summary": "PhillipCapital remains overweight on India’s defence sector, citing rising budgets, domestic procurement, ammunition replenishment and export growth. It named Solar Industries, HAL, Data Patterns, GRSE, Mazagon Dock, Cochin Shipyard, BDL and BEL amon…",
-          "link": "https://www.livemint.com/market/stock-market-news/looking-to-buy-defence-stocks-phillipcapital-picks-hal-bel-bdl-grse-as-top-bets-which-stock-offers-57-upside-11796383617945.html",
-          "source": "livemint",
-          "pubDate": "2026-12-04T18:34:25+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] General Updates",
           "summary": "Disclosure under Regulation 30 of SEBI (LODR), Reg 2015 - Imposition of Fines by NSE and BSE",
@@ -744,6 +788,17 @@
       "name": "ideaForge Technology",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Updates",
+          "summary": "Ideaforge Technology Limited has informed the Exchange regarding 'Resubmission of   financial results for the period ended 30-Sep-2026 in Machine Readable Form / Legible copy.'.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-07T16:30:34+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Ideaforge Technology Limited has informed the Exchange about Schedule of meet",
@@ -854,6 +909,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price",
+          "summary": "The IT stock opened at  ₹511.40 apiece on NSE today and touched an intraday high of  ₹549.95 on December 7.",
+          "link": "https://www.livemint.com/market/stock-market-news/kpit-technologies-shares-jump-7-despite-57-fall-in-a-year-buy-or-sell-brokerages-views-target-price-11796624214073.html",
+          "source": "livemint",
+          "pubDate": "2026-12-07T12:35:38+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.2
+          }
+        },
+        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "KPIT Technologies Limited has informed the Exchange about Copy of Newspaper Publication",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -906,17 +972,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-04T11:19:29+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "Brainbees Solutions among 5 stocks showing RSI Trending Up",
-          "summary": "Five Nifty 500 stocks gained over 4% and featured in StockEdge's RSI Trending Up scan for December 4. Netweb Technologies, Brainbees Solutions, Firstsource Solutions, Godawari Power &amp; Ispat and Triveni Turbine recorded RSI readings above 50, sign…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-5-stocks-showing-rsi-trending-up/slideshow/136439515.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-04T09:17:11+05:30",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -1019,6 +1074,28 @@
       "name": "Saksoft",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
+          "summary": "Saksoft shares have delivered strong performance in the recent past, gaining 34.52% in one week and 18.37% over the past month.",
+          "link": "https://www.livemint.com/market/stock-market-news/cybersecurity-stock-saksoft-jumps-13-extends-rally-for-third-straight-session-heres-why-check-returns-target-price-11796631173567.html",
+          "source": "livemint",
+          "pubDate": "2026-12-07T14:26:26+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "Explained: Why eMudhra, Saksoft, other cybersecurity stocks rallied up to 15% on Monday",
+          "summary": "Shares of cybersecurity firms such as Saksoft, Quick Heal, eMudhra and Expleo Solutions rallied up to 15% as a series of AI-powered cyberattacks heightened concerns over digital security. Calls to adopt post-quantum cryptography and the Centre's push…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/emudhra-saksoft-other-cybersecurity-stocks-rally-up-to-15/articleshow/136519398.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-07T13:24:25+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Change in Management",
           "summary": "Saksoft Limited has informed the Exchange about change in Management",
