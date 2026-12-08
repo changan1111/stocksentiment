@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T02:45:53.369140+00:00",
+  "fetchedAt": "2026-12-08T13:54:58.286007+00:00",
   "tickerCount": 32,
-  "articleCount": 97,
+  "articleCount": 99,
   "overview": {
-    "positive": 22,
+    "positive": 23,
     "negative": 4,
-    "neutral": 71
+    "neutral": 72
   },
   "stocks": [
     {
@@ -214,6 +214,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Action(s) taken or orders passed",
+          "summary": "Rashi Peripherals Limited has informed the Exchange about Action(s) taken or orders passed",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T16:03:05+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "Rashi Peripherals Limited has informed the Exchange about General Updates",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -236,17 +247,6 @@
           }
         },
         {
-          "title": "[NSE] Action(s) taken or orders passed",
-          "summary": "Rashi Peripherals Limited has informed the Exchange that the Company has received communication of order on November 24, 2026, from the office of Commissioner of customs (NS-V), Jawaharlal Nehru Custo",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-24T16:28:24+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Rashi Peripherals Limited has informed the Exchange about Transcript",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -265,33 +265,44 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Press Release",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \" Coforge and HFS Research Define Enterprise AI Control as a New Market Category for Enterprise Inte",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T11:16:54+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
+          "summary": "Top IT stocks to buy: The Nifty IT index has surged 24 per cent since September 2026 end. Tech Mahindra, Coforge, and TCS are among the top picks.",
+          "link": "https://www.livemint.com/market/stock-market-news/top-it-stocks-to-buy-nifty-it-index-up-24-since-september-2026-end-tech-mahindra-coforge-tcs-among-6-shares-list-11796703530660.html",
+          "source": "livemint",
+          "pubDate": "2026-12-08T10:08:03+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "Coforge among 9 stocks showing White Marubozu pattern",
+          "summary": "Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-08T09:52:58+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
           "summary": "Six BSE 100 stocks, including Divis Laboratories, Coforge and HAL, hit fresh 52-week highs as Sensex rallied. Divis Laboratories led the gains, rising nearly 25% in a month.",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms",
           "source": "economictimes.indiatimes",
           "pubDate": "2026-12-07T17:30:48+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"\"Coforge launches Cereleon, an AI-Native Engineering Organization to Scale Enterprise Transformatio",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-07T11:21:48+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "IT gains amid AI pains! Infosys, TCS, Coforge, other stocks jump up to 6% as AI worries mount after Nvidia’s delayed filing",
-          "summary": "Indian IT stocks rallied on Monday, lifting the Nifty IT index around 5%, as global concerns over artificial intelligence and Nvidia’s delayed quarterly filings weighed on technology sentiment. Investors are increasingly viewing Indian IT companies a…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-gains-amid-ai-pains-infosys-tcs-ltm-other-stocks-jump-up-to-5-as-ai-worries-grow-louder-after-nvidias-delayed-filing/articleshow/136517755.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-07T12:20:12+05:30",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -338,6 +349,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Persistent Systems Limited has informed the Exchange about Presentation",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T19:20:02+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "Persistent Systems Limited has informed the Exchange about Copy of Newspaper Publication",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -360,17 +382,6 @@
           }
         },
         {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Persistent Systems Limited has informed the Exchange about Schedule of meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-03T17:56:29+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
           "title": "[NSE] General Updates",
           "summary": "Persistent Systems Limited has informed the Exchange about General Updates",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -379,17 +390,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "Persistent Systems Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Found",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-01T13:35:40+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -548,6 +548,39 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Copy of Newspaper Publication",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Copy of Newspaper Publication regarding the completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T15:01:45+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "Coforge among 9 stocks showing White Marubozu pattern",
+          "summary": "Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-08T09:52:58+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "Dixon Technologies among 6 stocks showing RSI trending up",
+          "summary": "Six Nifty 500 stocks gained over 4.5% and featured in StockEdge's RSI Trending Up scan on December 8, 2026. The scan identifies stocks whose Relative Strength Index (RSI) has crossed above 50 from below, signalling strengthening price momentum.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-technologies-among-6-stocks-showing-rsi-trending-up/slideshow/136547553.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-08T09:39:13+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Shareholders meeting",
           "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -583,33 +616,22 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Tata Technologies Limited has informed the Exchange about Outcome of Investor Meeting",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T16:26:10+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Updates",
           "summary": "Tata Technologies Limited has informed the Exchange regarding 'Clarification on Machine Readable Form / Legible copy of Financial Results submitted for the period ended September 30, 2026'.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-02T16:43:24+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Tata Technologies Limited has informed the Exchange about meeting of Analysts / Institutional Investors scheduled on December 7, 2026 and December 8, 2026 at Singapore",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-01T14:22:25+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Investor Presentation",
-          "summary": "Tata Technologies Limited has informed the Exchange about Investor Presentation",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-19T09:40:18+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -628,6 +650,17 @@
       "name": "E2E Networks",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Copy of Newspaper Publication",
+          "summary": "E2E Networks Limited has informed the Exchange about Copy of Newspaper Publication",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T11:18:09+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Shareholders meeting",
           "summary": "E2E Networks Limited has informed the Exchange regarding Notice of Postal Ballot",
@@ -667,17 +700,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-24T13:05:16+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "E2E Networks Limited has informed the Exchange about incorporation of wholly owned subsidiary in State of Delaware United States of America (USA).",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-20T18:13:43+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -949,6 +971,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Copy of Newspaper Publication",
+          "summary": "Nazara Technologies Limited informs the Exchange about Copy of Newspaper Publication.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T18:51:18+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Shareholders meeting",
           "summary": "Nazara Technologies Limited informs the Exchange regarding Notice of Postal Ballot.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1086,22 +1119,11 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Cybersecurity stock Saksoft jumps 13%, extends rally for third straight session; here's why: Check returns, target price",
-          "summary": "Saksoft shares have delivered strong performance in the recent past, gaining 34.52% in one week and 18.37% over the past month.",
-          "link": "https://www.livemint.com/market/stock-market-news/cybersecurity-stock-saksoft-jumps-13-extends-rally-for-third-straight-session-heres-why-check-returns-target-price-11796631173567.html",
-          "source": "livemint",
-          "pubDate": "2026-12-07T14:26:26+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Explained: Why eMudhra, Saksoft, other cybersecurity stocks rallied up to 15% on Monday",
-          "summary": "Shares of cybersecurity firms such as Saksoft, Quick Heal, eMudhra and Expleo Solutions rallied up to 15% as a series of AI-powered cyberattacks heightened concerns over digital security. Calls to adopt post-quantum cryptography and the Centre's push…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/emudhra-saksoft-other-cybersecurity-stocks-rally-up-to-15/articleshow/136519398.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-07T13:24:25+05:30",
+          "title": "[NSE] Price movement",
+          "summary": "Significant movement in price has been observed in Saksoft Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T18:33:36+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -1250,6 +1272,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Press Release",
+          "summary": "Zen Technologies Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Zen Technologies Unveils VYOMRAK, India's First Fully Autonomous Drone Interceptor, at Rak",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T17:20:16+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] ESOP/ESOS/ESPS",
           "summary": "Zen Technologies Limited has informed the Exchange regarding Exercise of 1250  Options.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1277,17 +1310,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-19T22:47:37+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Outcome of Board Meeting",
-          "summary": "Zen Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on November 18, 2026.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-18T18:34:07+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
