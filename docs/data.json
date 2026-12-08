@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-07T12:37:07.420838+00:00",
+  "fetchedAt": "2026-12-08T02:45:53.369140+00:00",
   "tickerCount": 32,
-  "articleCount": 96,
+  "articleCount": 97,
   "overview": {
-    "positive": 24,
+    "positive": 22,
     "negative": 4,
-    "neutral": 68
+    "neutral": 71
   },
   "stocks": [
     {
@@ -214,6 +214,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Rashi Peripherals Limited has informed the Exchange about General Updates",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-07T18:39:33+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Agreements",
           "summary": "Rashi Peripherals Limited has informed the Exchange about execution of Share Purchase Agreement and Shareholders Agreement on November 24, 2026, for strategic sale of 26% shareholding of subsidiary co",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -281,17 +292,6 @@
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-gains-amid-ai-pains-infosys-tcs-ltm-other-stocks-jump-up-to-5-as-ai-worries-grow-louder-after-nvidias-delayed-filing/articleshow/136517755.cms",
           "source": "economictimes.indiatimes",
           "pubDate": "2026-12-07T12:20:12+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Nifty outlook positive; dips to offer buying opportunities: Analysts",
-          "summary": "Nifty shows a positive technical outlook as analysts advise buying on declines and support levels. A decisive breakout above 26,000 could attract fresh buying and trigger potential upward movement. Key stocks such as Coforge, HUL, and HCL Technologie…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-outlook-positive-buy-on-dips-as-25500-support-holds/articleshow/136511186.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-07T05:44:26+05:30",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -548,11 +548,22 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Shareholders meeting",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-07T22:24:36+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-04T18:09:47+00:00",
+          "pubDate": "2026-12-07T19:01:19+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -909,17 +920,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "KPIT Technologies shares jump 7% despite 57% fall in a year | Buy or sell? Brokerages' views, target price",
-          "summary": "The IT stock opened at  ₹511.40 apiece on NSE today and touched an intraday high of  ₹549.95 on December 7.",
-          "link": "https://www.livemint.com/market/stock-market-news/kpit-technologies-shares-jump-7-despite-57-fall-in-a-year-buy-or-sell-brokerages-views-target-price-11796624214073.html",
-          "source": "livemint",
-          "pubDate": "2026-12-07T12:35:38+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 0.2
-          }
-        },
-        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "KPIT Technologies Limited has informed the Exchange about Copy of Newspaper Publication",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -948,6 +948,17 @@
       "name": "Nazara Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Shareholders meeting",
+          "summary": "Nazara Technologies Limited informs the Exchange regarding Notice of Postal Ballot.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-07T18:54:36+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Nazara Technologies Limited informs the Exchange about Schedule of meet",
