@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-08T13:54:58.286007+00:00",
+  "fetchedAt": "2026-12-09T15:54:28.637618+00:00",
   "tickerCount": 32,
-  "articleCount": 99,
+  "articleCount": 95,
   "overview": {
-    "positive": 23,
+    "positive": 20,
     "negative": 4,
-    "neutral": 72
+    "neutral": 71
   },
   "stocks": [
     {
@@ -54,6 +54,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T22:56:12+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Bagging/Receiving of orders/contracts",
           "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -83,22 +94,22 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Press Release",
+          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated December 08, 2026, titled \"Titagarh-Built Diving Support Craft (DSC A21) Inducted into the Indian Navy Fleet\".",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-08T19:47:21+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Activation of Comprehensive Annual Maintenance Contract for Pune Metro Rail Project",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-01T21:25:18+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated November 23, 2026, titled \"Titagarh Rail Systems bags new order from JSW for 181 BFNSM1 wagons and 3 BVCM wagons",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-23T12:40:31+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -113,17 +124,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Transcript",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-16T19:20:35+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
@@ -265,44 +265,22 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Investor presentation in relation to Analyst and Investor Call on Company s  AI Initiatives and Growth Opportunities",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-09T16:44:41+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Press Release",
           "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \" Coforge and HFS Research Define Enterprise AI Control as a New Market Category for Enterprise Inte",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-08T11:16:54+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
-          "summary": "Top IT stocks to buy: The Nifty IT index has surged 24 per cent since September 2026 end. Tech Mahindra, Coforge, and TCS are among the top picks.",
-          "link": "https://www.livemint.com/market/stock-market-news/top-it-stocks-to-buy-nifty-it-index-up-24-since-september-2026-end-tech-mahindra-coforge-tcs-among-6-shares-list-11796703530660.html",
-          "source": "livemint",
-          "pubDate": "2026-12-08T10:08:03+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Coforge among 9 stocks showing White Marubozu pattern",
-          "summary": "Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-08T09:52:58+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
-          "summary": "Six BSE 100 stocks, including Divis Laboratories, Coforge and HAL, hit fresh 52-week highs as Sensex rallied. Divis Laboratories led the gains, rising nearly 25% in a month.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-07T17:30:48+05:30",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -328,17 +306,6 @@
           "sentiment": {
             "label": "Negative",
             "score": -1.0
-          }
-        },
-        {
-          "title": "[NSE] ESOP/ESOS/ESPS",
-          "summary": "Coforge Limited has informed the Exchange regarding Grant of Options under ESOP 2005",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-05T09:54:10+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
@@ -548,6 +515,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-09T11:36:26+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "Dixon Technologies (India) Limited has informed the Exchange about Copy of Newspaper Publication regarding the completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -556,28 +534,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Coforge among 9 stocks showing White Marubozu pattern",
-          "summary": "Nine Nifty 200 stocks featured in StockEdge's White Marubozu bullish scanner on December 8, 2026. Laurus Labs, Coforge and Dixon Technologies were among the stocks displaying this candlestick pattern, which signals strong buying momentum.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/slideshow/136547837.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-08T09:52:58+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Dixon Technologies among 6 stocks showing RSI trending up",
-          "summary": "Six Nifty 500 stocks gained over 4.5% and featured in StockEdge's RSI Trending Up scan on December 8, 2026. The scan identifies stocks whose Relative Strength Index (RSI) has crossed above 50 from below, signalling strengthening price momentum.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-technologies-among-6-stocks-showing-rsi-trending-up/slideshow/136547553.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-08T09:39:13+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -590,17 +546,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-07T19:01:19+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -608,7 +553,19 @@
       "symbol": "QUADRANT.NS",
       "name": "Quadrant Future Tek",
       "exchange": "NSE",
-      "articles": []
+      "articles": [
+        {
+          "title": "Quadrant Future Tek shares rally 15% today | What's driving the surge? Check stock returns and key details",
+          "summary": "Quadrant Future Tek share price opened at  ₹401.80 and closed at  ₹472.05 per share on NSE today. The stock touched an intraday high of  ₹485 apiece on December 9.",
+          "link": "https://www.livemint.com/market/stock-market-news/quadrant-future-tek-shares-rally-15-today-whats-driving-the-surge-check-stock-returns-and-key-details-11796829621304.html",
+          "source": "livemint",
+          "pubDate": "2026-12-09T21:16:19+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        }
+      ]
     },
     {
       "symbol": "TATATECH.NS",
@@ -651,6 +608,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Credit Rating",
+          "summary": "E2E Networks Limited has informed the Exchange about Credit Rating",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-09T15:09:10+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "E2E Networks Limited has informed the Exchange about Copy of Newspaper Publication",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -689,17 +657,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-26T18:41:41+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "E2E Networks Limited has informed the Exchange about Schedule of meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-24T13:05:16+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -891,6 +848,28 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-09T18:47:22+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "[NSE] Bagging/Receiving of orders/contracts",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-09T12:41:08+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "JSWINFRA: JSW Infrastructure Limited has informed the Exchange about- ESG Rating by Crisil ESG Ratings & Analytics Limited",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -910,28 +889,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Rumour Verification - Regulation 30(11)",
-          "summary": "JSW Infrastructure Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-30T16:38:17+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Bagging/Receiving of orders/contracts",
-          "summary": "JSW Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-13T17:13:39+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -1119,11 +1076,22 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Saksoft share price jumps 10%, rallies 39% in a week amid cybersecurity buzz: What lies ahead? Target price, stop-loss",
+          "summary": "Saksoft shares jumped nearly 10% on Wed, extending a sharp rally as global cyberattacks and calls for stronger encryption drew investor attention to cybersecurity companies. The co said it knew of no undisclosed development behind the move, while an …",
+          "link": "https://www.livemint.com/market/stock-market-news/saksoft-share-price-jumps-10-rallies-39-in-a-week-amid-cybersecurity-buzz-what-lies-ahead-target-price-stoploss-11796806391892.html",
+          "source": "livemint",
+          "pubDate": "2026-12-09T14:44:09+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0.0
+          }
+        },
+        {
           "title": "[NSE] Price movement",
           "summary": "Significant movement in price has been observed in Saksoft Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-08T18:33:36+00:00",
+          "pubDate": "2026-12-08T23:34:04+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -1161,17 +1129,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Saksoft Limited has informed the Exchange about Transcript",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-12T14:31:57+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -1182,10 +1139,10 @@
       "articles": [
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Earnings Call Transcript",
+          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Schedule of Institutional Investor meet to be held on 15th December, 2026",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-20T11:45:59+00:00",
+          "pubDate": "2026-12-09T16:30:30+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -1208,17 +1165,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-14T16:08:14+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Investor Presentation",
-          "summary": "Tvs Supply Chain Solutions Limited has informed the Exchange about Investor Presentation",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-13T21:32:08+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -1271,6 +1217,17 @@
       "name": "Zen Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Zen Technologies shares jump 6% after unveiling India's first autonomous drone interceptor VYOMRAK",
+          "summary": "Zen Technologies shares surged nearly 6% after unveiling VYOMRAK, India’s first fully autonomous Drone Interceptor, at Raksha Expo 2026 in Hyderabad. Integrated with its anti-drone system, the AI-enabled interceptor targets hostile drones, including …",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/zen-technologies-shares-jump-6-after-unveiling-indias-first-autonomous-drone-interceptor-vyomrak/articleshow/136581034.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-09T10:53:15+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Press Release",
           "summary": "Zen Technologies Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Zen Technologies Unveils VYOMRAK, India's First Fully Autonomous Drone Interceptor, at Rak",
