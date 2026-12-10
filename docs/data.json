@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-09T15:54:28.637618+00:00",
+  "fetchedAt": "2026-12-10T17:40:06.339355+00:00",
   "tickerCount": 32,
   "articleCount": 95,
   "overview": {
-    "positive": 20,
-    "negative": 4,
-    "neutral": 71
+    "positive": 18,
+    "negative": 3,
+    "neutral": 74
   },
   "stocks": [
     {
@@ -53,6 +53,17 @@
       "name": "Texmaco Rail",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] General Updates",
+          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about incorporation of step down wholly-owned subsidiary company",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-10T21:58:59+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
@@ -134,6 +145,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Allotment of Securities",
+          "summary": "AXISCADES Technologies Limited has informed the Exchange regarding allotment of 12250 securities pursuant to ESOP/ESPS through circular resolution passed on December 10, 2026",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-10T17:42:03+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Acquisition",
           "summary": "AXISCADES Technologies Limited has informed the Exchange about Acquisition",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -150,17 +172,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-27T15:34:06+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "AXISCADES Technologies Limited has informed the Exchange about Transcript",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-20T15:08:56+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -265,14 +276,25 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Coforge shares fall 3% amid Fed hike, Jefferies' concerns over AI revenue",
+          "summary": "Jefferies said domain expertise and reusable IP could strengthen the company's positioning in regulated industries, \"although commercial scalability and pricing are yet to be established.",
+          "link": "https://www.business-standard.com/markets/news/coforge-shares-fall-3-amid-fed-hike-jefferies-concerns-over-ai-revenue-126121000520_1.html",
+          "source": "business-standard",
+          "pubDate": "2026-12-10T13:46:41+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0.0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
-          "summary": "Investor presentation in relation to Analyst and Investor Call on Company s  AI Initiatives and Growth Opportunities",
+          "summary": "Transcript of the Analyst and Investor Call",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-09T16:44:41+00:00",
+          "pubDate": "2026-12-10T04:24:50+00:00",
           "sentiment": {
-            "label": "Positive",
-            "score": 1.0
+            "label": "Neutral",
+            "score": 0
           }
         },
         {
@@ -284,28 +306,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Shareholders meeting",
-          "summary": "Coforge Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-06T23:59:51+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Trading Window",
-          "summary": "Coforge Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-05T11:24:03+00:00",
-          "sentiment": {
-            "label": "Negative",
-            "score": -1.0
           }
         }
       ]
@@ -553,19 +553,7 @@
       "symbol": "QUADRANT.NS",
       "name": "Quadrant Future Tek",
       "exchange": "NSE",
-      "articles": [
-        {
-          "title": "Quadrant Future Tek shares rally 15% today | What's driving the surge? Check stock returns and key details",
-          "summary": "Quadrant Future Tek share price opened at  ₹401.80 and closed at  ₹472.05 per share on NSE today. The stock touched an intraday high of  ₹485 apiece on December 9.",
-          "link": "https://www.livemint.com/market/stock-market-news/quadrant-future-tek-shares-rally-15-today-whats-driving-the-surge-check-stock-returns-and-key-details-11796829621304.html",
-          "source": "livemint",
-          "pubDate": "2026-12-09T21:16:19+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        }
-      ]
+      "articles": []
     },
     {
       "symbol": "TATATECH.NS",
@@ -710,6 +698,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Commencement of commercial production/operations",
+          "summary": "Electronics Mart India Limited has informed the Exchange about Commencement of commercial production/operations",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-10T19:23:29+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "Electronics Mart India Limited has informed the Exchange about the detailed information on the incorporation of Joint-Venture/Associate Company - BYSK Retail Private Limited and the investment made th",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -847,6 +846,17 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
+          "summary": "When the closing price is above the VWAP, it means the stock closed at a price higher than its volume-weighted average traded price during the day. The VWAP gives greater weight to prices at which higher trading volumes occurred.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-10T09:12:19+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up",
@@ -1076,14 +1086,14 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Saksoft share price jumps 10%, rallies 39% in a week amid cybersecurity buzz: What lies ahead? Target price, stop-loss",
-          "summary": "Saksoft shares jumped nearly 10% on Wed, extending a sharp rally as global cyberattacks and calls for stronger encryption drew investor attention to cybersecurity companies. The co said it knew of no undisclosed development behind the move, while an …",
-          "link": "https://www.livemint.com/market/stock-market-news/saksoft-share-price-jumps-10-rallies-39-in-a-week-amid-cybersecurity-buzz-what-lies-ahead-target-price-stoploss-11796806391892.html",
-          "source": "livemint",
-          "pubDate": "2026-12-09T14:44:09+05:30",
+          "title": "Quick Heal, Saksoft shares rally up to 9% as AI fears fuel cybersecurity stocks",
+          "summary": "Cybersecurity stocks such as Saksoft, Quick Heal, eMudhra and TAC Infosec extended their gains amid growing concerns over AI-driven cyber threats. Anthropic has expanded safeguards for its Claude models to prevent their misuse in breaking encryption,…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/quick-heal-saksoft-shares-rally-up-to-9-as-ai-fears-fuel-cybersecurity-stocks/articleshow/136612586.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-10T11:33:18+05:30",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
+            "label": "Positive",
+            "score": 1.0
           }
         },
         {
@@ -1217,17 +1227,6 @@
       "name": "Zen Technologies",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Zen Technologies shares jump 6% after unveiling India's first autonomous drone interceptor VYOMRAK",
-          "summary": "Zen Technologies shares surged nearly 6% after unveiling VYOMRAK, India’s first fully autonomous Drone Interceptor, at Raksha Expo 2026 in Hyderabad. Integrated with its anti-drone system, the AI-enabled interceptor targets hostile drones, including …",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/zen-technologies-shares-jump-6-after-unveiling-indias-first-autonomous-drone-interceptor-vyomrak/articleshow/136581034.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-09T10:53:15+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Press Release",
           "summary": "Zen Technologies Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Zen Technologies Unveils VYOMRAK, India's First Fully Autonomous Drone Interceptor, at Rak",
