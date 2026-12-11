@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-10T17:40:06.339355+00:00",
+  "fetchedAt": "2026-12-11T18:58:50.956751+00:00",
   "tickerCount": 32,
-  "articleCount": 95,
+  "articleCount": 99,
   "overview": {
     "positive": 18,
-    "negative": 3,
-    "neutral": 74
+    "negative": 5,
+    "neutral": 76
   },
   "stocks": [
     {
@@ -54,22 +54,22 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "[NSE] General Updates",
-          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about incorporation of step down wholly-owned subsidiary company",
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-10T21:58:59+00:00",
+          "pubDate": "2026-12-11T14:25:00+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
           }
         },
         {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
+          "title": "[NSE] General Updates",
+          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about incorporation of step down wholly-owned subsidiary company",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-08T22:56:12+00:00",
+          "pubDate": "2026-12-10T21:58:59+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -276,14 +276,36 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Coforge shares fall 3% amid Fed hike, Jefferies' concerns over AI revenue",
-          "summary": "Jefferies said domain expertise and reusable IP could strengthen the company's positioning in regulated industries, \"although commercial scalability and pricing are yet to be established.",
-          "link": "https://www.business-standard.com/markets/news/coforge-shares-fall-3-amid-fed-hike-jefferies-concerns-over-ai-revenue-126121000520_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-10T13:46:41+05:30",
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Coforge Limited has informed the Exchange about Schedule of meet",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-11T11:53:53+00:00",
           "sentiment": {
             "label": "Neutral",
-            "score": 0.0
+            "score": 0
+          }
+        },
+        {
+          "title": "Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside",
+          "summary": "Motilal Oswal has identified six stocks, including Maruti Suzuki, Coforge and Max Healthcare, with potential upside of up to 37%. Here are its ratings and target prices.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-to-add-stocks-to-your-portfolio-motilal-oswal-bets-on-these-6-stocks-for-up-to-37-upside/slideshow/136646729.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-11T12:27:02+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "Coforge wants AI to rewrite its growth story. Can it deliver?",
+          "summary": "Coforge’s AI push is fuelling growth expectations, but its rich valuation leaves little room for execution missteps.",
+          "link": "https://www.livemint.com/market/mark-to-market/coforge-wants-ai-to-rewrite-its-growth-story-can-it-deliver-11796966171951.html",
+          "source": "livemint",
+          "pubDate": "2026-12-11T12:07:18+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
           }
         },
         {
@@ -406,7 +428,7 @@
           "summary": "Cyient Dlm Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-24T09:37:07+00:00",
+          "pubDate": "2026-12-11T19:18:27+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -443,17 +465,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
-          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
-          "source": "moneycontrol",
-          "pubDate": "2024-04-23T17:56:47+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -596,6 +607,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "AI crash hits D-Street! E2E Networks, Hitachi Energy, other AI-linked multibagger stocks drop up to 5% amid global selloff",
+          "summary": "AI-linked Indian stocks tumble as global technology shares face a sharp selloff over concerns about AI infrastructure financing and the sustainability of hyperscalers' spending, despite strong long-term returns.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-crash-hits-d-street-e2e-networks-hitachi-energy-other-ai-linked-multibagger-stocks-drop-up-to-5-amid-global-selloff/articleshow/136645429.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-11T12:06:36+05:30",
+          "sentiment": {
+            "label": "Negative",
+            "score": -0.143
+          }
+        },
+        {
           "title": "[NSE] Credit Rating",
           "summary": "E2E Networks Limited has informed the Exchange about Credit Rating",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -698,6 +720,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Updates",
+          "summary": "Electronics Mart India Limited has informed the Exchange regarding 'General Updates'.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-11T19:20:35+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Commencement of commercial production/operations",
           "summary": "Electronics Mart India Limited has informed the Exchange about Commencement of commercial production/operations",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -778,6 +811,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Ideaforge Technology Limited has informed the Exchange about General Updates",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-11T17:31:53+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Updates",
           "summary": "Ideaforge Technology Limited has informed the Exchange regarding 'Resubmission of   financial results for the period ended 30-Sep-2026 in Machine Readable Form / Legible copy.'.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -846,17 +890,6 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
-          "summary": "When the closing price is above the VWAP, it means the stock closed at a price higher than its volume-weighted average traded price during the day. The VWAP gives greater weight to prices at which higher trading volumes occurred.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-10T09:12:19+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
         {
           "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up",
@@ -938,6 +971,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Updates",
+          "summary": "Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-11T23:52:45+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "Nazara Technologies Limited informs the Exchange about Copy of Newspaper Publication.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -958,17 +1002,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Nazara Technologies Limited informs the Exchange about Schedule of meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-27T21:21:01+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -977,6 +1010,17 @@
       "name": "Netweb Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Stock Radar: Netweb Technologies stock showing signs of bottoming out after falling more than 20% from August 2026 highs",
+          "summary": "Netweb Technologies India Ltd is showing potential for growth after a rebound from its previous lows. Traders are being encouraged to consider buying the stock for future gains. Analysts predict that targets may reach up to Rs 5,000 within the next f…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-netweb-technologies-stock-showing-signs-of-bottoming-out-after-falling-more-than-20-from-august-2026-highs/articleshow/136624735.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-11T05:00:00+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] General Updates",
           "summary": "Netweb Technologies India Limited has informed the Exchange about ESG Rating by SES ESG",
@@ -1086,14 +1130,14 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Quick Heal, Saksoft shares rally up to 9% as AI fears fuel cybersecurity stocks",
-          "summary": "Cybersecurity stocks such as Saksoft, Quick Heal, eMudhra and TAC Infosec extended their gains amid growing concerns over AI-driven cyber threats. Anthropic has expanded safeguards for its Claude models to prevent their misuse in breaking encryption,…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/quick-heal-saksoft-shares-rally-up-to-9-as-ai-fears-fuel-cybersecurity-stocks/articleshow/136612586.cms",
+          "title": "$26 billion theme: Why cybersecurity is dominating the Indian stock market and why Vijay Kedia likes it?",
+          "summary": "Indian cybersecurity stocks have rallied sharply as concerns over AI-powered cyberattacks and the global shift to quantum-resistant encryption fuel expectations of a multi-year spending cycle. Shares of Quick Heal Technologies, eMudhra and Saksoft ha…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/26-billion-theme-why-cybersecurity-is-dominating-the-indian-stock-market-and-why-vijay-kedia-likes-it/articleshow/136642406.cms",
           "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-10T11:33:18+05:30",
+          "pubDate": "2026-12-11T09:49:14+05:30",
           "sentiment": {
-            "label": "Positive",
-            "score": 1.0
+            "label": "Neutral",
+            "score": 0
           }
         },
         {
