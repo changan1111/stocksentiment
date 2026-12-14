@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-11T18:58:50.956751+00:00",
+  "fetchedAt": "2026-12-14T18:26:43.874984+00:00",
   "tickerCount": 32,
-  "articleCount": 99,
+  "articleCount": 94,
   "overview": {
-    "positive": 18,
-    "negative": 5,
-    "neutral": 76
+    "positive": 16,
+    "negative": 3,
+    "neutral": 75
   },
   "stocks": [
     {
@@ -144,6 +144,17 @@
       "name": "Axiscades Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Press Release",
+          "summary": "AXISCADES Technologies Limited has informed the Exchange regarding a press release dated December 14, 2026, titled \"AXISCADES and Stahlkontor sign MoU on strategic cooperation in aerospace\".",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-14T11:49:07+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Allotment of Securities",
           "summary": "AXISCADES Technologies Limited has informed the Exchange regarding allotment of 12250 securities pursuant to ESOP/ESPS through circular resolution passed on December 10, 2026",
@@ -284,28 +295,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside",
-          "summary": "Motilal Oswal has identified six stocks, including Maruti Suzuki, Coforge and Max Healthcare, with potential upside of up to 37%. Here are its ratings and target prices.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-to-add-stocks-to-your-portfolio-motilal-oswal-bets-on-these-6-stocks-for-up-to-37-upside/slideshow/136646729.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-11T12:27:02+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "Coforge wants AI to rewrite its growth story. Can it deliver?",
-          "summary": "Coforge’s AI push is fuelling growth expectations, but its rich valuation leaves little room for execution missteps.",
-          "link": "https://www.livemint.com/market/mark-to-market/coforge-wants-ai-to-rewrite-its-growth-story-can-it-deliver-11796966171951.html",
-          "source": "livemint",
-          "pubDate": "2026-12-11T12:07:18+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -479,7 +468,7 @@
           "summary": "Dcx Systems Limited has informed the Exchange about General Updates",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-11-13T11:08:09+00:00",
+          "pubDate": "2026-12-14T17:20:28+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -502,17 +491,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-11-11T19:23:39+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Monitoring Agency Report",
-          "summary": "Monitoring Agency report for the quarter ended September 30, 2026",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-11T17:34:42+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -606,17 +584,6 @@
       "name": "E2E Networks",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "AI crash hits D-Street! E2E Networks, Hitachi Energy, other AI-linked multibagger stocks drop up to 5% amid global selloff",
-          "summary": "AI-linked Indian stocks tumble as global technology shares face a sharp selloff over concerns about AI infrastructure financing and the sustainability of hyperscalers' spending, despite strong long-term returns.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-crash-hits-d-street-e2e-networks-hitachi-energy-other-ai-linked-multibagger-stocks-drop-up-to-5-amid-global-selloff/articleshow/136645429.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-11T12:06:36+05:30",
-          "sentiment": {
-            "label": "Negative",
-            "score": -0.143
-          }
-        },
         {
           "title": "[NSE] Credit Rating",
           "summary": "E2E Networks Limited has informed the Exchange about Credit Rating",
@@ -720,22 +687,22 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "[NSE] Updates",
-          "summary": "Electronics Mart India Limited has informed the Exchange regarding 'General Updates'.",
+          "title": "[NSE] Commencement of commercial production/operations",
+          "summary": "Electronics Mart India Limited has informed the Exchange about Commencement of commercial production/operations",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-11T19:20:35+00:00",
+          "pubDate": "2026-12-14T13:56:54+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
           }
         },
         {
-          "title": "[NSE] Commencement of commercial production/operations",
-          "summary": "Electronics Mart India Limited has informed the Exchange about Commencement of commercial production/operations",
+          "title": "[NSE] Updates",
+          "summary": "Electronics Mart India Limited has informed the Exchange regarding 'General Updates'.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-10T19:23:29+00:00",
+          "pubDate": "2026-12-11T19:20:35+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -751,17 +718,6 @@
             "label": "Positive",
             "score": 1.0
           }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Electronics Mart India Limited has informed the Exchange about Schedule of meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-27T14:24:48+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -770,6 +726,17 @@
       "name": "Garden Reach Shipbuilders",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List",
+          "summary": "Best stocks to buy for 2027: ICICI Securities has recommended 9 stocks to buy for the next 1 year: SBI, ITC Hotels, &amp;nbsp;HCL Tech, Siemens Energy, Garden Reach Shipbuilders, Alivus Life Sciences, Engineers India, CEAT, and Sudarshan Chemical.",
+          "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html",
+          "source": "livemint",
+          "pubDate": "2026-12-14T16:07:46+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] General Updates",
           "summary": "Disclosure under Regulation 30 of SEBI (LODR), Reg 2015 - Imposition of Fines by NSE and BSE",
@@ -863,24 +830,13 @@
       "articles": [
         {
           "title": "[NSE] General Updates",
-          "summary": "IKIO Technologies Limited has informed the Exchange about Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Investors/Analysts meet   Outcome",
+          "summary": "IKIO Technologies Limited has informed the Exchange about Intimation of Schedule of Analyst/Institutional Investor Meetings on dated 16th December, 2026.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-04T15:58:22+00:00",
+          "pubDate": "2026-12-12T16:23:15+00:00",
           "sentiment": {
-            "label": "Negative",
-            "score": -1.0
-          }
-        },
-        {
-          "title": "[NSE] Spurt in Volume",
-          "summary": "Significant increase in volume has been observed in IKIO Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the mark",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-18T17:58:20+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
+            "label": "Neutral",
+            "score": 0
           }
         }
       ]
@@ -890,6 +846,17 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about Schedule of meet",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-14T15:56:02+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Arrangements for strategic, technical, manufacturing, or marketing tie up",
@@ -1011,17 +978,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Stock Radar: Netweb Technologies stock showing signs of bottoming out after falling more than 20% from August 2026 highs",
-          "summary": "Netweb Technologies India Ltd is showing potential for growth after a rebound from its previous lows. Traders are being encouraged to consider buying the stock for future gains. Analysts predict that targets may reach up to Rs 5,000 within the next f…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-netweb-technologies-stock-showing-signs-of-bottoming-out-after-falling-more-than-20-from-august-2026-highs/articleshow/136624735.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-11T05:00:00+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] General Updates",
           "summary": "Netweb Technologies India Limited has informed the Exchange about ESG Rating by SES ESG",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1129,17 +1085,6 @@
       "name": "Saksoft",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "$26 billion theme: Why cybersecurity is dominating the Indian stock market and why Vijay Kedia likes it?",
-          "summary": "Indian cybersecurity stocks have rallied sharply as concerns over AI-powered cyberattacks and the global shift to quantum-resistant encryption fuel expectations of a multi-year spending cycle. Shares of Quick Heal Technologies, eMudhra and Saksoft ha…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/26-billion-theme-why-cybersecurity-is-dominating-the-indian-stock-market-and-why-vijay-kedia-likes-it/articleshow/136642406.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-11T09:49:14+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
         {
           "title": "[NSE] Price movement",
           "summary": "Significant movement in price has been observed in Saksoft Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so",
@@ -1272,6 +1217,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "Zen Technologies Limited has informed the Exchange about General Updates",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-12T23:06:07+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Press Release",
           "summary": "Zen Technologies Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Zen Technologies Unveils VYOMRAK, India's First Fully Autonomous Drone Interceptor, at Rak",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1299,17 +1255,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-04T17:14:43+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "Zen Technologies Limited has informed the Exchange about General Updates",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-19T22:47:37+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
