@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-14T18:26:43.874984+00:00",
+  "fetchedAt": "2026-12-15T22:35:12.672803+00:00",
   "tickerCount": 32,
-  "articleCount": 94,
+  "articleCount": 96,
   "overview": {
-    "positive": 16,
+    "positive": 19,
     "negative": 3,
-    "neutral": 75
+    "neutral": 74
   },
   "stocks": [
     {
@@ -508,7 +508,7 @@
           "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-09T11:36:26+00:00",
+          "pubDate": "2026-12-15T16:16:00+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -727,17 +727,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List",
-          "summary": "Best stocks to buy for 2027: ICICI Securities has recommended 9 stocks to buy for the next 1 year: SBI, ITC Hotels, &amp;nbsp;HCL Tech, Siemens Energy, Garden Reach Shipbuilders, Alivus Life Sciences, Engineers India, CEAT, and Sudarshan Chemical.",
-          "link": "https://www.livemint.com/market/stock-market-news/best-stocks-to-buy-for-2027-sbi-itc-hotels-hcl-tech-garden-reach-5-more-for-up-to-27-returns-check-targets-list-11797244197319.html",
-          "source": "livemint",
-          "pubDate": "2026-12-14T16:07:46+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] General Updates",
           "summary": "Disclosure under Regulation 30 of SEBI (LODR), Reg 2015 - Imposition of Fines by NSE and BSE",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -846,6 +835,28 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Nifty prediction for tomorrow by experts, Dec16: Gap up or down? Bulls hover near 26K; LG, JSW Infra top stocks to buy",
+          "summary": "Nifty prediction for tomorrow, December 16: Markets experts said that Nifty is likely to remain in consolidation mode in the short term. Nifty said that 25,800 to 25,770 zone will act as immediate support, while 26,000 to 26,1000 remains a strong res…",
+          "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-by-experts-dec16-gap-up-or-down-bulls-hover-near-26k-lg-jsw-infra-top-stocks-to-buy-11797343083027.html",
+          "source": "livemint",
+          "pubDate": "2026-12-15T19:47:50+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "Looking to buy? These 5 JM Financial stock picks may deserve a spot in your portfolio",
+          "summary": "JM Financial has reiterated Buy ratings on GMR Airports, JSW Infrastructure, Affle 3I and MTAR Technologies, while initiating coverage on Prestige Estates Projects. Here are its five stock picks.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-to-buy-these-5-jm-financial-stock-picks-may-deserve-a-spot-in-your-portfolio/slideshow/136747724.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-15T10:46:32+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Schedule of meet",
@@ -1086,6 +1097,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Cyber security stocks surge! Saksoft, TAC Infosec, others rally up to 5%. Should you buy?",
+          "summary": "Cybersecurity stocks such as Saksoft, TAC Infosec, Quick Heal Technologies and Expleo Solutions gained up to 5% amid growing concerns over AI-driven cyberattacks and the shift towards quantum-resistant encryption. With India's cybersecurity market ex…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cyber-security-stocks-surge-saksoft-tac-infosec-others-rally-up-to-5-should-you-buy/articleshow/136750930.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-15T13:32:11+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Price movement",
           "summary": "Significant movement in price has been observed in Saksoft Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1137,6 +1159,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Amalgamation/Merger",
+          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Corrigendum to the order of the NCLT, Bengaluru Bench sanctioning the Scheme of Amalgamation",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-15T16:48:02+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Schedule of Institutional Investor meet to be held on 15th December, 2026",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1156,17 +1189,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Copy of Newspaper Publication",
-          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Copy of Newspaper Publication of the Unaudited Standalone and Consolidated Financial Results for the quarter and half year ended Sept",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-14T16:08:14+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
