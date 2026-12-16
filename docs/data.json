@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-15T22:35:12.672803+00:00",
+  "fetchedAt": "2026-12-16T13:56:56.678385+00:00",
   "tickerCount": 32,
   "articleCount": 96,
   "overview": {
-    "positive": 19,
-    "negative": 3,
+    "positive": 18,
+    "negative": 4,
     "neutral": 74
   },
   "stocks": [
@@ -58,7 +58,7 @@
           "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-11T14:25:00+00:00",
+          "pubDate": "2026-12-16T10:31:30+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -84,17 +84,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Copy of Newspaper Publication",
-          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Copy of Newspaper Publication regarding Special Window for transfer and dematerialisation of physical securities",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-26T18:52:10+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
@@ -196,6 +185,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
+          "summary": "Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-16T15:22:53+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.333
+          }
+        },
+        {
           "title": "[NSE] Shareholders meeting",
           "summary": "Avalon Technologies Limited has submitted the Exchange a copy of Scrutinizer's Report of  Extraordinary General Meeting held on November 21, 2026. Further, the company has informed the Exchange regard",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -287,6 +287,28 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Press Release",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Coforge positioned as a Leader in Everest Group s Software Product Engineering Services for Hi-tech",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-16T11:05:32+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&amp;M | List",
+          "summary": "Jefferies has turned underweight on IT, trimmed Reliance Industries and exited Hindustan Zinc in its India portfolio reshuffle. It increased exposure to large private banks, upgraded consumer discretionary to neutral and added LG Electronics India, M…",
+          "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-and-sell-jefferies-cuts-weight-on-ril-coforge-exits-hindustan-zinc-adds-lg-electronics-m-m-list-11797409218255.html",
+          "source": "livemint",
+          "pubDate": "2026-12-16T14:17:57+05:30",
+          "sentiment": {
+            "label": "Negative",
+            "score": -0.333
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Coforge Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -306,17 +328,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \" Coforge and HFS Research Define Enterprise AI Control as a New Market Category for Enterprise Inte",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-08T11:16:54+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -455,6 +466,17 @@
             "label": "Neutral",
             "score": 0
           }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
         }
       ]
     },
@@ -508,7 +530,7 @@
           "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-15T16:16:00+00:00",
+          "pubDate": "2026-12-16T14:12:23+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -767,6 +789,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Allotment of Securities",
+          "summary": "Ideaforge Technology Limited has informed the Exchange regarding allotment of 24818 securities pursuant to ESOP/ESPS at its meeting held on December 16, 2026",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-16T16:02:18+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "Ideaforge Technology Limited has informed the Exchange about General Updates",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -798,17 +831,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Allotment of Securities",
-          "summary": "Ideaforge Technology Limited has informed the Exchange regarding allotment of 380574 securities pursuant to ESOP/ESPS at its meeting held on November 18, 2026",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-18T16:17:36+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -819,10 +841,10 @@
       "articles": [
         {
           "title": "[NSE] General Updates",
-          "summary": "IKIO Technologies Limited has informed the Exchange about Intimation of Schedule of Analyst/Institutional Investor Meetings on dated 16th December, 2026.",
+          "summary": "IKIO Technologies Limited has informed the Exchange about Investors/Analysts meet   Outcome held on 16th December, 2026.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-12T16:23:15+00:00",
+          "pubDate": "2026-12-16T16:59:36+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -835,28 +857,6 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Nifty prediction for tomorrow by experts, Dec16: Gap up or down? Bulls hover near 26K; LG, JSW Infra top stocks to buy",
-          "summary": "Nifty prediction for tomorrow, December 16: Markets experts said that Nifty is likely to remain in consolidation mode in the short term. Nifty said that 25,800 to 25,770 zone will act as immediate support, while 26,000 to 26,1000 remains a strong res…",
-          "link": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-by-experts-dec16-gap-up-or-down-bulls-hover-near-26k-lg-jsw-infra-top-stocks-to-buy-11797343083027.html",
-          "source": "livemint",
-          "pubDate": "2026-12-15T19:47:50+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "Looking to buy? These 5 JM Financial stock picks may deserve a spot in your portfolio",
-          "summary": "JM Financial has reiterated Buy ratings on GMR Airports, JSW Infrastructure, Affle 3I and MTAR Technologies, while initiating coverage on Prestige Estates Projects. Here are its five stock picks.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-to-buy-these-5-jm-financial-stock-picks-may-deserve-a-spot-in-your-portfolio/slideshow/136747724.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-15T10:46:32+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Schedule of meet",
@@ -1097,17 +1097,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Cyber security stocks surge! Saksoft, TAC Infosec, others rally up to 5%. Should you buy?",
-          "summary": "Cybersecurity stocks such as Saksoft, TAC Infosec, Quick Heal Technologies and Expleo Solutions gained up to 5% amid growing concerns over AI-driven cyberattacks and the shift towards quantum-resistant encryption. With India's cybersecurity market ex…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cyber-security-stocks-surge-saksoft-tac-infosec-others-rally-up-to-5-should-you-buy/articleshow/136750930.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-15T13:32:11+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] Price movement",
           "summary": "Significant movement in price has been observed in Saksoft Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1238,6 +1227,17 @@
       "name": "Zen Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
+          "summary": "Elara Capital maintains a Buy rating on Zen Technologies, projecting 32% upside to  ₹2,530. It cites expansion into drones, naval systems and battlefield management technology, alongside potential order wins and exports, as growth drivers.&amp;nbsp;",
+          "link": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
+          "source": "livemint",
+          "pubDate": "2026-12-16T18:17:44+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] General Updates",
           "summary": "Zen Technologies Limited has informed the Exchange about General Updates",
