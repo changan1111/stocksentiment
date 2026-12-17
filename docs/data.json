@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-16T13:56:56.678385+00:00",
+  "fetchedAt": "2026-12-17T09:13:28.516024+00:00",
   "tickerCount": 32,
-  "articleCount": 96,
+  "articleCount": 97,
   "overview": {
-    "positive": 18,
-    "negative": 4,
-    "neutral": 74
+    "positive": 19,
+    "negative": 3,
+    "neutral": 75
   },
   "stocks": [
     {
@@ -287,6 +287,39 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] ESOP/ESOS/ESPS",
+          "summary": "Coforge Limited has informed the Exchange regarding Allotment of 167089  Shares.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-17T12:22:55+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
+          "summary": "High dividend IT stock: HDFC Securities calls Coforge India's highest-quality IT growth engine, citing its strong execution, AI adoption and acquisition track record. The brokerage has initiated coverage with a Buy rating and a  ₹2,675 target price, …",
+          "link": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html",
+          "source": "livemint",
+          "pubDate": "2026-12-17T13:18:45+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
+          "title": "HDFC Securities initiates coverage on Coforge with Buy rating. Check target price, upside potential",
+          "summary": "HDFC Securities initiated coverage on Coforge shares with a Buy rating and a target price of Rs 2,675, implying an upside of nearly 19%. The brokerage sees Coforge as a high-quality growth player in the IT sector, projecting 27.4% revenue CAGR over F…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-securities-initiates-coverage-on-coforge-with-buy-rating-check-target-price-upside-potential/articleshow/136808934.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-17T09:38:11+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Press Release",
           "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 16, 2026, titled \"Coforge positioned as a Leader in Everest Group s Software Product Engineering Services for Hi-tech",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -295,17 +328,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Stocks to buy and sell: Jefferies cuts weight on RIL, Coforge, exits Hindustan Zinc; adds LG Electronics, M&amp;M | List",
-          "summary": "Jefferies has turned underweight on IT, trimmed Reliance Industries and exited Hindustan Zinc in its India portfolio reshuffle. It increased exposure to large private banks, upgraded consumer discretionary to neutral and added LG Electronics India, M…",
-          "link": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-and-sell-jefferies-cuts-weight-on-ril-coforge-exits-hindustan-zinc-adds-lg-electronics-m-m-list-11797409218255.html",
-          "source": "livemint",
-          "pubDate": "2026-12-16T14:17:57+05:30",
-          "sentiment": {
-            "label": "Negative",
-            "score": -0.333
           }
         },
         {
@@ -527,10 +549,10 @@
       "articles": [
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-16T14:12:23+00:00",
+          "pubDate": "2026-12-17T13:52:33+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -542,17 +564,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-08T15:01:45+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Shareholders meeting",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Notice of Postal Ballot",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-07T22:24:36+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -1188,6 +1199,28 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Press Release",
+          "summary": "Unimech Aerospace and Manufacturing Limited has informed the Exchange regarding a press release dated December 17, 2026, titled \"Unimech Breaks Ground on &#8377;320 Crore Advanced Semiconductor Manufa",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-17T09:59:19+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
+          "summary": "Unimech said it had held the groundbreaking ceremony for its Semiconductor Centre of Excellence at the KIADB Devanahalli General Industrial Area in Bengaluru.",
+          "link": "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html",
+          "source": "business-standard",
+          "pubDate": "2026-12-17T11:16:54+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Unimech Aerospace and Manufacturing Limited has informed the Exchange about Schedule of Analyst/Institutional Investor Meeting and Plant Visit",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1196,17 +1229,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Press Release",
-          "summary": "Unimech Aerospace and Manufacturing Limited has informed the Exchange regarding a press release dated November 26, 2026, titled \"Unimech Expands into Advanced Surface Engineering through a &#8377;45 C",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-26T14:13:43+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -1227,17 +1249,6 @@
       "name": "Zen Technologies",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Zen Technologies shares: Why Elara Capital sees 36% more upside in multibagger stock even after a 700% rally in 5 years",
-          "summary": "Elara Capital maintains a Buy rating on Zen Technologies, projecting 32% upside to  ₹2,530. It cites expansion into drones, naval systems and battlefield management technology, alongside potential order wins and exports, as growth drivers.&amp;nbsp;",
-          "link": "https://www.livemint.com/market/stock-market-news/zen-technologies-shares-why-elara-capital-sees-36-more-upside-in-multibagger-stock-even-after-a-700-rally-in-5-years-11797424039364.html",
-          "source": "livemint",
-          "pubDate": "2026-12-16T18:17:44+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] General Updates",
           "summary": "Zen Technologies Limited has informed the Exchange about General Updates",
