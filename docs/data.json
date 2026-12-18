@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-17T18:12:26.428243+00:00",
+  "fetchedAt": "2026-12-18T09:06:48.309651+00:00",
   "tickerCount": 32,
-  "articleCount": 98,
+  "articleCount": 95,
   "overview": {
-    "positive": 20,
-    "negative": 3,
-    "neutral": 75
+    "positive": 17,
+    "negative": 4,
+    "neutral": 74
   },
   "stocks": [
     {
@@ -185,17 +185,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
-          "summary": "Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-16T15:22:53+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 0.333
-          }
-        },
-        {
           "title": "[NSE] Shareholders meeting",
           "summary": "Avalon Technologies Limited has submitted the Exchange a copy of Scrutinizer's Report of  Extraordinary General Meeting held on November 21, 2026. Further, the company has informed the Exchange regard",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -295,28 +284,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "High dividend IT stock: HDFC Securities sees 17% return, calls it India's highest-quality IT growth engine - Do you own?",
-          "summary": "High dividend IT stock: HDFC Securities calls Coforge India's highest-quality IT growth engine, citing its strong execution, AI adoption and acquisition track record. The brokerage has initiated coverage with a Buy rating and a  ₹2,675 target price, …",
-          "link": "https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html",
-          "source": "livemint",
-          "pubDate": "2026-12-17T13:18:45+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "HDFC Securities initiates coverage on Coforge with Buy rating. Check target price, upside potential",
-          "summary": "HDFC Securities initiated coverage on Coforge shares with a Buy rating and a target price of Rs 2,675, implying an upside of nearly 19%. The brokerage sees Coforge as a high-quality growth player in the IT sector, projecting 27.4% revenue CAGR over F…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-securities-initiates-coverage-on-coforge-with-buy-rating-check-target-price-upside-potential/articleshow/136808934.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-17T09:38:11+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -488,17 +455,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
-          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
-          "source": "moneycontrol",
-          "pubDate": "2024-04-23T17:56:47+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
         }
       ]
     },
@@ -617,6 +573,28 @@
       "name": "E2E Networks",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity",
+          "summary": "E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-18T09:46:37+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0.0
+          }
+        },
+        {
+          "title": "Stocks in news: Adani Enterprises, Tata Motors PV, Paytm, E2E Networks, Honasa Consumer and Juniper Green Energy",
+          "summary": "Indian benchmarks finished flat, with 25,500 seen as a possible Nifty rebound base. Adani explored airlines, Tata Motors raised prices, and Paytm secured a stay on its tax demand. E2E launched an AI sandbox; Honasa block deals moved Rs 1,636 crore, w…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-adani-enterprises-tata-motors-pv-paytm-e2e-networks-honasa-consumer-and-juniper-green-energy/articleshow/136828744.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-18T06:00:00+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Product launch",
           "summary": "E2E Networks Limited has informed the Exchange about Product launch",
@@ -869,6 +847,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "JSWINFRA: JSW Infrastructure Limited has informed the Exchange about ESG Rating by ESG Risk Assessments & Insights Limited",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-18T10:33:58+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "JSW Infrastructure Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -899,28 +888,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "JSWINFRA: JSW Infrastructure Limited has informed the Exchange about- ESG Rating by Crisil ESG Ratings & Analytics Limited",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-04T13:08:38+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Credit Rating",
-          "summary": "JSW Infrastructure Limited has informed the Exchange about Credit Rating",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-01T19:21:39+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
@@ -999,6 +966,17 @@
       "name": "Netweb Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy?",
+          "summary": "Netweb Technologies shares rose as much as 4.3% amid investor interest in India’s AI and data centre expansion. Strong earnings, a  ₹2,629 crore order book and growth prospects support sentiment. Technically, the stock is consolidating between  ₹4,40…",
+          "link": "https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html",
+          "source": "livemint",
+          "pubDate": "2026-12-18T11:26:41+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] General Updates",
           "summary": "Netweb Technologies India Limited has informed the Exchange about ESG Rating by SES ESG",
@@ -1199,11 +1177,11 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Unimech Aerospace share price jumps 10% as Nuvama initiates coverage with Buy, sees 24% upside |What lies ahead? Targets",
-          "summary": "Unimech Aerospace shares rose about 10% after Nuvama initiated coverage with a Buy rating and a  ₹2,282 target, implying 24.4% upside. The brokerage cited long-term contracts, a growing order book and expansion into precision components.",
-          "link": "https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html",
+          "title": "122% returns in 2026 so far but Motilal Oswal sees 17% more gains in this defence stock - Should you buy? Target price",
+          "summary": "Unimech Aerospace shares rose nearly 2% on Friday, December 18, as part of its overall bullish momentum over the past few trading sessions. Motilal Oswal maintained its Buy rating&amp;nbsp;",
+          "link": "https://www.livemint.com/market/stock-market-news/122-returns-in-2026-so-far-but-motilal-oswal-sees-17-more-gains-in-this-defence-stock-should-you-buy-target-price-11797582306951.html",
           "source": "livemint",
-          "pubDate": "2026-12-17T15:59:11+05:30",
+          "pubDate": "2026-12-18T14:27:13+05:30",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -1218,17 +1196,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
-          "summary": "Unimech said it had held the groundbreaking ceremony for its Semiconductor Centre of Excellence at the KIADB Devanahalli General Industrial Area in Bengaluru.",
-          "link": "https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-17T11:16:54+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
