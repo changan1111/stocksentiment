@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T09:06:48.309651+00:00",
+  "fetchedAt": "2026-12-18T17:58:49.616638+00:00",
   "tickerCount": 32,
   "articleCount": 95,
   "overview": {
@@ -95,10 +95,10 @@
       "articles": [
         {
           "title": "[NSE] Press Release",
-          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated December 08, 2026, titled \"Titagarh-Built Diving Support Craft (DSC A21) Inducted into the Indian Navy Fleet\".",
+          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated December 18, 2026, titled \"Titagarh Achieves Back-to-Back CommissioningMilestones with DSC A22 Joining the India",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-08T19:47:21+00:00",
+          "pubDate": "2026-12-18T18:58:13+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -110,17 +110,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-01T21:25:18+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Bagging/Receiving of orders/contracts",
-          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Bagging/Receiving of orders/contracts",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-18T16:28:12+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -454,6 +443,17 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
+          }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -928,32 +928,32 @@
       "articles": [
         {
           "title": "[NSE] Updates",
-          "summary": "Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015.",
+          "summary": "Nazara Technologies Limited informs the Exchange regarding Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015 - Intimation of Corporate Guarantee.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-11T23:52:45+00:00",
+          "pubDate": "2026-12-18T23:27:25+00:00",
           "sentiment": {
             "label": "Negative",
             "score": -1.0
           }
         },
         {
-          "title": "[NSE] Copy of Newspaper Publication",
-          "summary": "Nazara Technologies Limited informs the Exchange about Copy of Newspaper Publication.",
+          "title": "[NSE] Resignation",
+          "summary": "Nazara Technologies Limited informs the Exchange regarding Resignation of Mr Vikash Mittersain as Non- Executive Director of the company w.e.f. December 18, 2026.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-08T18:51:18+00:00",
+          "pubDate": "2026-12-18T23:17:08+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
           }
         },
         {
-          "title": "[NSE] Shareholders meeting",
-          "summary": "Nazara Technologies Limited informs the Exchange regarding Notice of Postal Ballot.",
+          "title": "[NSE] Outcome of Board Meeting",
+          "summary": "Nazara Technologies Limited informs the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-07T18:54:36+00:00",
+          "pubDate": "2026-12-18T23:03:55+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -966,17 +966,6 @@
       "name": "Netweb Technologies",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "AI Multibagger stock Netweb Technologies shares jump 45% in 2026, create over 400% wealth in 5 years: Still a buy?",
-          "summary": "Netweb Technologies shares rose as much as 4.3% amid investor interest in India’s AI and data centre expansion. Strong earnings, a  ₹2,629 crore order book and growth prospects support sentiment. Technically, the stock is consolidating between  ₹4,40…",
-          "link": "https://www.livemint.com/market/stock-market-news/ai-multibagger-stock-netweb-technologies-shares-jump-45-in-2026-create-over-400-wealth-in-5-years-still-a-buy-11797572809863.html",
-          "source": "livemint",
-          "pubDate": "2026-12-18T11:26:41+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] General Updates",
           "summary": "Netweb Technologies India Limited has informed the Exchange about ESG Rating by SES ESG",
@@ -1176,6 +1165,17 @@
       "name": "Unimech Aerospace",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Unimech Aerospace hits 52-week high, gains 4%; MOFSL reiterates BUY rating",
+          "summary": "Unimech Aerospace has rallied nearly 15% in the last two trading sessions, after the company said it held the groundbreaking ceremony for its ₹320 crore semiconductor manufacturing plant in Bengaluru.",
+          "link": "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html",
+          "source": "business-standard",
+          "pubDate": "2026-12-18T14:48:34+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "122% returns in 2026 so far but Motilal Oswal sees 17% more gains in this defence stock - Should you buy? Target price",
           "summary": "Unimech Aerospace shares rose nearly 2% on Friday, December 18, as part of its overall bullish momentum over the past few trading sessions. Motilal Oswal maintained its Buy rating&amp;nbsp;",
