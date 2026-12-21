@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-21T10:01:48.295513+00:00",
+  "fetchedAt": "2026-12-21T21:26:11.187394+00:00",
   "tickerCount": 32,
-  "articleCount": 94,
+  "articleCount": 95,
   "overview": {
-    "positive": 19,
-    "negative": 3,
-    "neutral": 72
+    "positive": 18,
+    "negative": 2,
+    "neutral": 75
   },
   "stocks": [
     {
@@ -455,17 +455,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
-          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
-          "source": "moneycontrol",
-          "pubDate": "2024-04-23T17:56:47+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
         }
       ]
     },
@@ -826,13 +815,13 @@
       "articles": [
         {
           "title": "[NSE] General Updates",
-          "summary": "JSWINFRA: JSW Infrastructure Limited has informed the Exchange about ESG Rating by ESG Risk Assessments & Insights Limited",
+          "summary": "JSW Infrastructure Limited has informed the Exchange about ESG Rating by S&P Global",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-18T10:33:58+00:00",
+          "pubDate": "2026-12-21T17:53:15+00:00",
           "sentiment": {
-            "label": "Negative",
-            "score": -1.0
+            "label": "Neutral",
+            "score": 0
           }
         },
         {
@@ -904,6 +893,28 @@
       "name": "Nazara Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Nazara Technologies Limited informs the Exchange about Schedule of meet.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-21T19:13:33+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "Kamath Associates-backed Nazara Tech promoters sell 93 lakh shares worth Rs 350 crore in bulk deals",
+          "summary": "Nazara Technologies promoter Nitish Mittersain and Mitter Infotech sold shares worth nearly Rs 350 crore through bulk deals. Despite promoter stake sales, the stock gained 6.34% to Rs 393.20, taking its 2026 returns to 39%.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/kamath-associates-backed-nazara-tech-promoters-sell-93-lakh-shares-worth-rs-350-crore-in-bulk-deals/articleshow/136927052.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-21T20:57:53+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0.0
+          }
+        },
         {
           "title": "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
           "summary": "Nazara Technologies opened at  ₹370 apiece on NSE today, as compared to previous close of  ₹369.75 on Friday last week and touched an intraday high of  ₹408 apiece on December 21.",
