@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-21T21:26:11.187394+00:00",
+  "fetchedAt": "2026-12-22T09:48:30.667808+00:00",
   "tickerCount": 32,
-  "articleCount": 95,
+  "articleCount": 98,
   "overview": {
     "positive": 18,
-    "negative": 2,
-    "neutral": 75
+    "negative": 4,
+    "neutral": 76
   },
   "stocks": [
     {
@@ -93,6 +93,17 @@
       "name": "Titagarh Rail Systems",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
+          "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/titagarh-rail-systems-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136938641.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-22T09:25:22+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Press Release",
           "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated December 18, 2026, titled \"Titagarh Achieves Back-to-Back CommissioningMilestones with DSC A22 Joining the India",
@@ -277,13 +288,24 @@
       "articles": [
         {
           "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 21, 2026, titled \" Coforge expands EvolveOps.AI capabilities on Microsoft Azure to accelerate autonomous Enterprise I",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 22, 2026, titled \"Coforge and Noida Authority create  Nakshatra Park , a green oasis in Noida\".",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-21T11:16:50+00:00",
+          "pubDate": "2026-12-22T11:42:18+00:00",
           "sentiment": {
-            "label": "Positive",
-            "score": 1.0
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions | Key reasons why",
+          "summary": "Indian IT stocks fell as broad market weakness, foreign investor selling and concerns about global technology demand weighed on sentiment. The Nifty IT index has declined in eight of the past nine sessions. A stronger rupee, high US yields and subdue…",
+          "link": "https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html",
+          "source": "livemint",
+          "pubDate": "2026-12-22T09:58:09+05:30",
+          "sentiment": {
+            "label": "Negative",
+            "score": -0.2
           }
         },
         {
@@ -303,17 +325,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-11T11:53:53+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "Transcript of the Analyst and Investor Call",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-10T04:24:50+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -455,6 +466,17 @@
             "label": "Neutral",
             "score": 0
           }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
         }
       ]
     },
@@ -538,6 +560,17 @@
       "name": "Tata Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Trading Window",
+          "summary": "Tata Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-22T10:30:55+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
         {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Tata Technologies Limited has informed the Exchange about Outcome of Investor Meeting",
@@ -894,6 +927,28 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Nazara Tech dips 4% after promoter Nitish Mittersain, others sell shares in Rs 350 crore block deal",
+          "summary": "Nazara Technologies shares will be in focus after promoter entities Nitish Mittersain and Mitter Infotech LLP sold shares worth around Rs 350 crore through bulk deals at Rs 375 apiece. Mittersain offloaded 60 lakh shares worth Rs 225 crore, while Mit…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/nazara-tech-shares-in-focus-after-promoter-nitish-mittersain-others-sell-shares-in-rs-350-crore-block-deal/articleshow/136938116.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-22T09:17:27+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0.0
+          }
+        },
+        {
+          "title": "Stocks in news: HCL Tech, Adani Enterprises, Bank of India, IIFL Finance, Nazara Tech, Oberoi Realty and Welspun Group",
+          "summary": "Indian markets fell on Monday as company news takes focus on Tuesday. Welspun disclosed a cyber incident; Bank of India reported unauthorised access in Uganda. HCLTech expanded an AI-led services partnership, while Lupin won US approval for Vortioxet…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-hcl-tech-adani-enterprises-bank-of-india-iifl-finance-nazara-tech-oberoi-realty-and-welspun-group/articleshow/136929956.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-22T06:00:00+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Nazara Technologies Limited informs the Exchange about Schedule of meet.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -913,17 +968,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0.0
-          }
-        },
-        {
-          "title": "Nazara Technologies shares jump 9% defying stock market trend | What's driving the rally? Check stock returns",
-          "summary": "Nazara Technologies opened at  ₹370 apiece on NSE today, as compared to previous close of  ₹369.75 on Friday last week and touched an intraday high of  ₹408 apiece on December 21.",
-          "link": "https://www.livemint.com/market/stock-market-news/nazara-technologies-shares-jump-9-defying-stock-market-trend-whats-driving-the-rally-check-stock-returns-11797834903277.html",
-          "source": "livemint",
-          "pubDate": "2026-12-21T13:02:16+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -1126,6 +1170,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Record Date",
+          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange that Record date for the purpose of Scheme of Amalgamation is 04th January 2027.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-22T15:00:43+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Action(s) taken or orders passed",
           "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about an order received from office of the Commissioner of Central Tax, Karnataka.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1166,17 +1221,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Nifty India Defence index rallies 14% in 1 month, hits new high; here's why",
-          "summary": "Aerospace & defence stocks: Paras Defence, Mishra Dhatu Nigam, Hindustan Aeronautics, Unimech Aerospace, Aequs, Zen Technologies and Mazagaon Dock surged 5-10% in Monday's intraday trade.",
-          "link": "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-21T12:52:33+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] Press Release",
           "summary": "Unimech Aerospace and Manufacturing Limited has informed the Exchange regarding a press release dated December 17, 2026, titled \"Unimech Breaks Ground on &#8377;320 Crore Advanced Semiconductor Manufa",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1216,17 +1260,6 @@
       "name": "Zen Technologies",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Nifty India Defence index rallies 14% in 1 month, hits new high; here's why",
-          "summary": "Aerospace & defence stocks: Paras Defence, Mishra Dhatu Nigam, Hindustan Aeronautics, Unimech Aerospace, Aequs, Zen Technologies and Mazagaon Dock surged 5-10% in Monday's intraday trade.",
-          "link": "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-21T12:52:33+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Press Release",
           "summary": "Zen Technologies Limited has informed the Exchange regarding a press release dated December 19, 2026, titled \"Zen Technologies moves into near space with Dashagriv Aerospace, sharpens its radar edge w",
