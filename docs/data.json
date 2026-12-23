@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-22T19:48:09.019864+00:00",
+  "fetchedAt": "2026-12-23T09:30:49.403350+00:00",
   "tickerCount": 32,
-  "articleCount": 94,
+  "articleCount": 97,
   "overview": {
-    "positive": 16,
+    "positive": 22,
     "negative": 3,
-    "neutral": 75
+    "neutral": 72
   },
   "stocks": [
     {
@@ -13,6 +13,17 @@
       "name": "Jupiter Wagons",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "RVNL, IRFC, Jupiter Wagons, Titagarh Rail, BEML, Texmaco: Which railway stock is a buy ahead of Budget 2027?",
+          "summary": "Railway stocks buy or sell before Budget: Experts are dividend on railway stocks ahead of Budget 2027. Experts said that railway capex is already high, and its growth is largely priced into many of the stocks.&amp;nbsp;",
+          "link": "https://www.livemint.com/market/stock-market-news/rvnl-irfc-jupiter-wagons-titagarh-rail-beml-texmaco-which-railway-stock-is-a-buy-ahead-of-budget-2027-11797995478475.html",
+          "source": "livemint",
+          "pubDate": "2026-12-23T08:53:42+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.714
+          }
+        },
         {
           "title": "[NSE] Press Release",
           "summary": "Jupiter Wagons Limited has informed the Exchange regarding a press release dated November 23, 2026, titled \"Jupiter Wagons to manufacture metro trains and propulsion systems in India through joint ven",
@@ -54,6 +65,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "RVNL, IRFC, Jupiter Wagons, Titagarh Rail, BEML, Texmaco: Which railway stock is a buy ahead of Budget 2027?",
+          "summary": "Railway stocks buy or sell before Budget: Experts are dividend on railway stocks ahead of Budget 2027. Experts said that railway capex is already high, and its growth is largely priced into many of the stocks.&amp;nbsp;",
+          "link": "https://www.livemint.com/market/stock-market-news/rvnl-irfc-jupiter-wagons-titagarh-rail-beml-texmaco-which-railway-stock-is-a-buy-ahead-of-budget-2027-11797995478475.html",
+          "source": "livemint",
+          "pubDate": "2026-12-23T08:53:42+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.714
+          }
+        },
+        {
           "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
           "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Schedule of meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -93,6 +115,17 @@
       "name": "Titagarh Rail Systems",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "RVNL, IRFC, Jupiter Wagons, Titagarh Rail, BEML, Texmaco: Which railway stock is a buy ahead of Budget 2027?",
+          "summary": "Railway stocks buy or sell before Budget: Experts are dividend on railway stocks ahead of Budget 2027. Experts said that railway capex is already high, and its growth is largely priced into many of the stocks.&amp;nbsp;",
+          "link": "https://www.livemint.com/market/stock-market-news/rvnl-irfc-jupiter-wagons-titagarh-rail-beml-texmaco-which-railway-stock-is-a-buy-ahead-of-budget-2027-11797995478475.html",
+          "source": "livemint",
+          "pubDate": "2026-12-23T08:53:42+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.714
+          }
+        },
         {
           "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
           "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
@@ -288,13 +321,13 @@
       "articles": [
         {
           "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 22, 2026, titled \"Coforge and Noida Authority create  Nakshatra Park , a green oasis in Noida\".",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Coforge Launches Coforge Lexicon  to Bring Trusted Domain Intelligence to Enterprise AI for Financi",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-22T11:42:18+00:00",
+          "pubDate": "2026-12-23T14:31:21+00:00",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0
+            "label": "Positive",
+            "score": 1.0
           }
         },
         {
@@ -303,17 +336,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-17T12:22:55+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Coforge Limited has informed the Exchange about Schedule of meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-11T11:53:53+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -454,6 +476,17 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
+          }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -738,6 +771,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers",
+          "summary": "Shipyard shares declined in 2026 even as the defence index advanced, after years of strong long-term gains. Analysts see lower valuations and government backing for maritime development as possible recovery catalysts, though performance will hinge on…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-23T10:54:38+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.5
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the  SEBI Listi",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -924,17 +968,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Nazara Tech dips 4% after promoter Nitish Mittersain, others sell shares in Rs 350 crore block deal",
-          "summary": "Nazara Technologies shares will be in focus after promoter entities Nitish Mittersain and Mitter Infotech LLP sold shares worth around Rs 350 crore through bulk deals at Rs 375 apiece. Mittersain offloaded 60 lakh shares worth Rs 225 crore, while Mit…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/nazara-tech-shares-in-focus-after-promoter-nitish-mittersain-others-sell-shares-in-rs-350-crore-block-deal/articleshow/136938116.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-22T09:17:27+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
           }
         },
         {
