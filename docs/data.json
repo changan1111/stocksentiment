@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-23T09:30:49.403350+00:00",
+  "fetchedAt": "2026-12-23T19:27:01.047005+00:00",
   "tickerCount": 32,
-  "articleCount": 97,
+  "articleCount": 96,
   "overview": {
-    "positive": 22,
-    "negative": 3,
+    "positive": 18,
+    "negative": 6,
     "neutral": 72
   },
   "stocks": [
@@ -13,17 +13,6 @@
       "name": "Jupiter Wagons",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "RVNL, IRFC, Jupiter Wagons, Titagarh Rail, BEML, Texmaco: Which railway stock is a buy ahead of Budget 2027?",
-          "summary": "Railway stocks buy or sell before Budget: Experts are dividend on railway stocks ahead of Budget 2027. Experts said that railway capex is already high, and its growth is largely priced into many of the stocks.&amp;nbsp;",
-          "link": "https://www.livemint.com/market/stock-market-news/rvnl-irfc-jupiter-wagons-titagarh-rail-beml-texmaco-which-railway-stock-is-a-buy-ahead-of-budget-2027-11797995478475.html",
-          "source": "livemint",
-          "pubDate": "2026-12-23T08:53:42+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 0.714
-          }
-        },
         {
           "title": "[NSE] Press Release",
           "summary": "Jupiter Wagons Limited has informed the Exchange regarding a press release dated November 23, 2026, titled \"Jupiter Wagons to manufacture metro trains and propulsion systems in India through joint ven",
@@ -65,14 +54,14 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "RVNL, IRFC, Jupiter Wagons, Titagarh Rail, BEML, Texmaco: Which railway stock is a buy ahead of Budget 2027?",
-          "summary": "Railway stocks buy or sell before Budget: Experts are dividend on railway stocks ahead of Budget 2027. Experts said that railway capex is already high, and its growth is largely priced into many of the stocks.&amp;nbsp;",
-          "link": "https://www.livemint.com/market/stock-market-news/rvnl-irfc-jupiter-wagons-titagarh-rail-beml-texmaco-which-railway-stock-is-a-buy-ahead-of-budget-2027-11797995478475.html",
-          "source": "livemint",
-          "pubDate": "2026-12-23T08:53:42+05:30",
+          "title": "[NSE] Trading Window",
+          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-23T16:49:58+00:00",
           "sentiment": {
-            "label": "Positive",
-            "score": 0.714
+            "label": "Negative",
+            "score": -1.0
           }
         },
         {
@@ -96,17 +85,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Bagging/Receiving of orders/contracts",
-          "summary": "Texmaco Rail & Engineering Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-26T19:22:58+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
         }
       ]
     },
@@ -115,17 +93,6 @@
       "name": "Titagarh Rail Systems",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "RVNL, IRFC, Jupiter Wagons, Titagarh Rail, BEML, Texmaco: Which railway stock is a buy ahead of Budget 2027?",
-          "summary": "Railway stocks buy or sell before Budget: Experts are dividend on railway stocks ahead of Budget 2027. Experts said that railway capex is already high, and its growth is largely priced into many of the stocks.&amp;nbsp;",
-          "link": "https://www.livemint.com/market/stock-market-news/rvnl-irfc-jupiter-wagons-titagarh-rail-beml-texmaco-which-railway-stock-is-a-buy-ahead-of-budget-2027-11797995478475.html",
-          "source": "livemint",
-          "pubDate": "2026-12-23T08:53:42+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 0.714
-          }
-        },
         {
           "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
           "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
@@ -166,6 +133,17 @@
       "name": "Axiscades Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Trading Window",
+          "summary": "AXISCADES Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-23T17:51:21+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
         {
           "title": "[NSE] Giving guarantees/indemnity/ becoming a surety for third party",
           "summary": "AXISCADES Technologies Limited has informed the Exchange about Giving guarantees/indemnity/ becoming a surety for third party",
@@ -208,17 +186,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "AXISCADES Technologies Limited has informed the Exchange about General Updates",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-27T15:34:06+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
@@ -321,10 +288,10 @@
       "articles": [
         {
           "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Coforge Launches Coforge Lexicon  to Bring Trusted Domain Intelligence to Enterprise AI for Financi",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Coforge and Vobis ARC Announce Strategic Partnership to Advance Enterprise Identity Security\".",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-23T14:31:21+00:00",
+          "pubDate": "2026-12-23T19:49:20+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
@@ -476,17 +443,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
-          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
-          "source": "moneycontrol",
-          "pubDate": "2024-04-23T17:56:47+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -863,10 +819,10 @@
       "articles": [
         {
           "title": "[NSE] General Updates",
-          "summary": "IKIO Technologies Limited has informed the Exchange about Investors/Analysts meet   Outcome held on 16th December, 2026.",
+          "summary": "IKIO Technologies Limited has informed the Exchange schedule of Investor meet (Virtual) on dated 29th December, 2026.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-16T16:59:36+00:00",
+          "pubDate": "2026-12-23T18:19:09+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -931,6 +887,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Trading Window",
+          "summary": "KPIT Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-23T16:54:38+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Copy of Newspaper Publication",
           "summary": "KPIT Technologies Limited has informed the Exchange about Copy of Newspaper Publication",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -959,6 +926,17 @@
       "name": "Nazara Technologies",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Copy of Newspaper Publication",
+          "summary": "Nazara Technologies Limited informs the Exchange about Copy of Newspaper Publication",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-23T17:31:39+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Addendum",
           "summary": "Nazara Technologies Limited informs the Exchange about Addendum to the Postal Ballot Notice dated December 07, 2026.",
@@ -1158,6 +1136,17 @@
       "name": "TVS Supply Chain Solutions",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
+          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about approval of Business Collaboration Agreement",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-23T17:36:06+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Record Date",
           "summary": "TVS Supply Chain Solutions Limited has informed the Exchange that Record date for the purpose of Scheme of Amalgamation is 04th January 2027.",
