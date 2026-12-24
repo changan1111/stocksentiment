@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-23T19:27:01.047005+00:00",
+  "fetchedAt": "2026-12-24T09:47:46.243176+00:00",
   "tickerCount": 32,
-  "articleCount": 96,
+  "articleCount": 98,
   "overview": {
     "positive": 18,
-    "negative": 6,
-    "neutral": 72
+    "negative": 7,
+    "neutral": 73
   },
   "stocks": [
     {
@@ -93,17 +93,6 @@
       "name": "Titagarh Rail Systems",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
-          "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price.",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/titagarh-rail-systems-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136938641.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-22T09:25:22+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Press Release",
           "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding a press release dated December 18, 2026, titled \"Titagarh Achieves Back-to-Back CommissioningMilestones with DSC A22 Joining the India",
@@ -287,6 +276,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
+          "summary": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
+          "link": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
+          "source": "business-standard",
+          "pubDate": "2026-12-24T07:53:54+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Press Release",
           "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Coforge and Vobis ARC Announce Strategic Partnership to Advance Enterprise Identity Security\".",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -443,6 +443,17 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
+          }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -727,17 +738,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers",
-          "summary": "Shipyard shares declined in 2026 even as the defence index advanced, after years of strong long-term gains. Analysts see lower valuations and government backing for maritime development as possible recovery catalysts, though performance will hinge on…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-23T10:54:38+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 0.5
-          }
-        },
-        {
           "title": "[NSE] General Updates",
           "summary": "In terms of Regulation 30 and other applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended (the  SEBI Listi",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -989,6 +989,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Trading Window",
+          "summary": "Netweb Technologies India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-24T13:25:25+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] General Updates",
           "summary": "Netweb Technologies India Limited has informed the Exchange about ESG Rating by SES ESG",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1019,17 +1030,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Netweb Technologies India Limited has informed the Exchange about Schedule of meet",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-16T15:29:40+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
@@ -1136,6 +1136,28 @@
       "name": "TVS Supply Chain Solutions",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
+          "summary": "TVS Supply Chain Solutions shares fell nearly 7% in Thursday trading amid unusually high volumes and reported block deals, for which exchanges had yet to release details. The stock traded below key moving averages, while analysts cited weak momentum …",
+          "link": "https://www.livemint.com/market/stock-market-news/why-is-tvs-supply-chains-share-price-falling-today-stock-crashes-6-after-large-trade-expert-decodes-technical-outlook-11798092881787.html",
+          "source": "livemint",
+          "pubDate": "2026-12-24T12:19:12+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 0.333
+          }
+        },
+        {
+          "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
+          "summary": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
+          "link": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
+          "source": "business-standard",
+          "pubDate": "2026-12-24T07:53:54+05:30",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
           "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about approval of Business Collaboration Agreement",
