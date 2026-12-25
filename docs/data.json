@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-25T09:51:03.781061+00:00",
+  "fetchedAt": "2026-12-25T19:11:10.097128+00:00",
   "tickerCount": 32,
   "articleCount": 99,
   "overview": {
     "positive": 18,
-    "negative": 9,
-    "neutral": 72
+    "negative": 10,
+    "neutral": 71
   },
   "stocks": [
     {
@@ -229,10 +229,21 @@
           "summary": "Rashi Peripherals Limited has informed the Exchange about Action(s) taken or orders passed",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-08T16:03:05+00:00",
+          "pubDate": "2026-12-25T16:45:36+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
+          }
+        },
+        {
+          "title": "[NSE] Trading Window",
+          "summary": "Rashi Peripherals Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-25T11:29:24+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
           }
         },
         {
@@ -256,17 +267,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Rashi Peripherals Limited has informed the Exchange about Transcript",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-13T14:44:11+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -275,6 +275,17 @@
       "name": "Coforge",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
+          "summary": "Best IT stock to buy in 2027: Experts believe tradition IT stocks are expected to attract bulls' attention after the AI bubble burst",
+          "link": "https://www.livemint.com/market/stock-market-news/best-it-stocks-to-buy-in-2027-tcs-infosys-hcl-tech-coforge-others-experts-suggest-10-shares-for-up-to-16-returns-11798190516810.html",
+          "source": "livemint",
+          "pubDate": "2026-12-25T16:19:48+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
           "summary": "Motilal Oswal expects Indian IT companies to report a stable but mixed Q3FY27, with muted discretionary demand and a stronger rupee weighing on margins. HCLTech, LTIMindtree and Tech Mahindra may lead large-cap growth, while Persistent and Coforge ar…",
@@ -421,17 +432,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
-          "summary": "Cyient DLM lowered its FY27 revenue growth forecast to 20–25% from 25–30% and EBITDA margin guidance to 7.5–8% from 9–10%, citing raw material shortages and supply chain disruptions. It expects performance to recover in Q4 FY27, supported by a  ₹2,81…",
-          "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
-          "source": "livemint",
-          "pubDate": "2026-12-24T19:45:50+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
