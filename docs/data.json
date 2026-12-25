@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-24T19:22:08.816828+00:00",
+  "fetchedAt": "2026-12-25T09:51:03.781061+00:00",
   "tickerCount": 32,
-  "articleCount": 101,
+  "articleCount": 99,
   "overview": {
     "positive": 18,
     "negative": 9,
-    "neutral": 74
+    "neutral": 72
   },
   "stocks": [
     {
@@ -284,17 +284,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 0.5
-          }
-        },
-        {
-          "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
-          "summary": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
-          "link": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-24T07:53:54+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         },
         {
@@ -1180,17 +1169,6 @@
       "name": "TVS Supply Chain Solutions",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
-          "summary": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
-          "link": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-24T07:53:54+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
         {
           "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
           "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about approval of Business Collaboration Agreement",
