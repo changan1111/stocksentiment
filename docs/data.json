@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-28T23:11:06.826398+00:00",
+  "fetchedAt": "2026-12-29T10:23:50.583816+00:00",
   "tickerCount": 32,
-  "articleCount": 109,
+  "articleCount": 111,
   "overview": {
-    "positive": 19,
-    "negative": 18,
-    "neutral": 72
+    "positive": 22,
+    "negative": 21,
+    "neutral": 68
   },
   "stocks": [
     {
@@ -236,6 +236,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Shareholders meeting",
+          "summary": "Rashi Peripherals Limited has informed the Exchange regarding Notice of Postal Ballot",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-29T15:45:58+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Action(s) taken or orders passed",
           "summary": "Rashi Peripherals Limited has informed the Exchange about Action(s) taken or orders passed",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -267,17 +278,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Agreements",
-          "summary": "Rashi Peripherals Limited has informed the Exchange about execution of Share Purchase Agreement and Shareholders Agreement on November 24, 2026, for strategic sale of 26% shareholding of subsidiary co",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-24T22:52:34+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -288,24 +288,24 @@
       "articles": [
         {
           "title": "[NSE] Press Release",
-          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Coforge and Vobis ARC Announce Strategic Partnership to Advance Enterprise Identity Security\".",
+          "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"Coforge launches agentic state and product rollout to help insurers turn new markets into revenue f",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-23T19:49:20+00:00",
+          "pubDate": "2026-12-29T11:01:20+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
           }
         },
         {
-          "title": "[NSE] ESOP/ESOS/ESPS",
-          "summary": "Coforge Limited has informed the Exchange regarding Allotment of 167089  Shares.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-17T12:22:55+00:00",
+          "title": "These 3 IT stocks defy sectoral rout in 2026, rally up to 38% as Nifty IT tanks 17%; what's next?",
+          "summary": "While Coforge, Oracle Financial Services Software, and Tech Mahindra rose in 2026, the Nifty IT index declined. Coforge climbed 38%, Oracle Financial Services Software gained 26%, and Tech Mahindra advanced 16%. Analysts cited deal momentum, product …",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/these-3-it-stocks-defy-sectoral-rout-in-2026-rally-up-to-38-as-nifty-it-tanks-17-whats-next/articleshow/137129124.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-29T11:22:16+05:30",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -435,47 +435,36 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
-          "summary": "Cyient DLM share price: Today's sharp selling in Cyient DLM shares was triggered after the company trimmed its revenue guidance for FY2027. Cyient DLM ius engaged in the aerospace and defence industry.&amp;nbsp;",
-          "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-share-price-falls-for-2nd-day-hits-20-lower-circuit-why-is-defence-companys-stock-falling-today-11798439501421.html",
+          "title": "Cyient DLM shares have crashed over 35% in the past three trading sessions…lets understand why and what lies ahead.",
+          "summary": "A second FY27 guidance disappointment sent Cyient DLM shares sharply lower, as supply constraints undermined revenue and margin expectations. High valuation, weakening margins and management turnover amplified the decline. The recovery thesis now dep…",
+          "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-have-crashed-over-35-in-the-past-three-trading-sessions-lets-understand-why-and-what-lies-ahead-11798531183202.html",
           "source": "livemint",
-          "pubDate": "2026-12-28T12:27:33+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
-          }
-        },
-        {
-          "title": "Cyient DLM shares hit 20% lower circuit after firm cuts margin, revenue guidance for FY27",
-          "summary": "Cyient DLM shares hit the 20% lower circuit after the company cut its FY27 revenue growth guidance to 20-25% from 25-30%, citing raw material shortages and supply chain disruptions. The management also flagged pressure on profitability, with EBITDA m…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cyient-dlm-shares-hit-20-lower-circuit-after-firm-cuts-margin-revenue-guidance-for-fy27/articleshow/137096889.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-28T09:59:17+05:30",
+          "pubDate": "2026-12-29T13:41:19+05:30",
           "sentiment": {
             "label": "Positive",
-            "score": 0.2
+            "score": 0.5
           }
         },
         {
-          "title": "Cyient DLM stock price tanks 20% on FY27 guidance cut",
-          "summary": "Cyient DLM cut FY27 revenue growth guidance to 20-25% (from 25-30%) and EBITDA margin to 7.5-8.0% (from 9-10%).",
-          "link": "https://www.business-standard.com/markets/news/cyient-dlm-stock-price-tanks-20-on-fy27-guidance-cut-126122800157_1.html",
-          "source": "business-standard",
-          "pubDate": "2026-12-28T09:56:10+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
-          }
-        },
-        {
-          "title": "Stocks in news: YES Bank, Bharat Forge, Cyient DLM, Bank of Baroda, Dr Reddy's",
-          "summary": "Indian benchmark indices fell on Thursday as selling continued and investors exercised caution during the weekly expiry. YES Bank's board will consider raising funds through eligible securities or other permissible routes at its December 30 meeting. …",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-yes-bank-bharat-forge-cyient-dlm-bank-of-baroda-dr-reddys/articleshow/137094217.cms",
+          "title": "Cyient DLM shares tank 18%, extend losing streak to 3rd day. What triggered the sharp selloff?",
+          "summary": "Cyient DLM shares plunged after the company cut its FY27 revenue growth guidance to 20-25% from 25-30%, citing raw material shortages and supply chain disruptions.",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cyient-dlm-shares-tank-18-extend-losing-streak-to-3rd-day-what-triggered-the-sharp-selloff/articleshow/137129060.cms",
           "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-28T06:58:51+05:30",
+          "pubDate": "2026-12-29T11:18:37+05:30",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0
+            "label": "Negative",
+            "score": -0.2
+          }
+        },
+        {
+          "title": "Cyient DLM shares crash 42% in 3 days;  ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
+          "summary": "Why Cyient DLM is down today: Cyient DLM shares have crashed 42% in just three days, erasing  ₹1,790 crore in its market cap. Notably, Cyient DLM has cut its revenue guidance, triggering a sell-off in the stoc.",
+          "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html",
+          "source": "livemint",
+          "pubDate": "2026-12-29T10:09:17+05:30",
+          "sentiment": {
+            "label": "Negative",
+            "score": -0.333
           }
         },
         {
@@ -520,6 +509,17 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
+          }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -814,17 +814,6 @@
       "name": "Garden Reach Shipbuilders",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Best shipping and maritime defence stocks to buy?",
-          "summary": "GRSE vs Mazagon Dock vs Adani Ports vs Shipping Corporation of India: Amid buzz for the defence stocks on Dalal Street,&amp;nbsp;",
-          "link": "https://www.livemint.com/market/stock-market-news/grse-vs-mazagon-dock-vs-adani-ports-vs-shipping-corporation-of-india-best-shipping-and-maritime-defence-stocks-to-buy-11798453349543.html",
-          "source": "livemint",
-          "pubDate": "2026-12-28T16:51:50+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Trading Window",
           "summary": "Garden Reach Shipbuilders & Engineers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
@@ -1161,6 +1150,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+          "summary": "Four Nifty500 stocks, including Yes Bank, eClerx Services, PG Electroplast and Emami, gained over 1.5% and closed above their respective 200-day moving averages on December 28, according to StockEdge's technical scan data. The breakout signals a pote…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-29T08:23:34+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Adoption of new line(s) of business",
           "summary": "PG Electroplast Limited has informed the Exchange about Adoption of new line(s) of business",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1228,6 +1228,17 @@
       "name": "Saksoft",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Cybersecurity stocks surge up to 70% in one month but analysts feel the party is just getting started. What’s ahead in 2027?",
+          "summary": "Cybersecurity stocks surged over the past month even as the Sensex and Nifty slipped 1%. Quick Heal climbed 62%, eMudhra advanced 67%, and Saksoft and iValue gained. Analysts cite digitisation, cloud adoption, regulation and AI-driven threats as driv…",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/cybersecurity-stocks-surge-up-to-70-in-one-month-but-analysts-feel-the-party-is-just-getting-started-whats-ahead-in-2027/articleshow/137129602.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-29T11:35:24+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Resignation of Director/KMP/SMP",
           "summary": "Saksoft Limited has informed the Exchange about Resignation of Director/KMP/SMP",
@@ -1330,6 +1341,17 @@
       "name": "Unimech Aerospace",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Trading Window",
+          "summary": "Unimech Aerospace and Manufacturing Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-29T14:28:56+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
         {
           "title": "[NSE] Press Release",
           "summary": "Unimech Aerospace and Manufacturing Limited has informed the Exchange regarding a press release dated December 17, 2026, titled \"Unimech Breaks Ground on &#8377;320 Crore Advanced Semiconductor Manufa",
