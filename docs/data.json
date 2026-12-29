@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-29T10:23:50.583816+00:00",
+  "fetchedAt": "2026-12-29T20:36:35.369824+00:00",
   "tickerCount": 32,
-  "articleCount": 111,
+  "articleCount": 110,
   "overview": {
-    "positive": 22,
-    "negative": 21,
-    "neutral": 68
+    "positive": 20,
+    "negative": 23,
+    "neutral": 67
   },
   "stocks": [
     {
@@ -457,17 +457,6 @@
           }
         },
         {
-          "title": "Cyient DLM shares crash 42% in 3 days;  ₹1,790 crore m-cap gone; what went wrong? Should you buy or sell or hold?",
-          "summary": "Why Cyient DLM is down today: Cyient DLM shares have crashed 42% in just three days, erasing  ₹1,790 crore in its market cap. Notably, Cyient DLM has cut its revenue guidance, triggering a sell-off in the stoc.",
-          "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-crash-42-in-3-days-rs-1-790-crore-m-cap-gone-what-went-wrong-should-you-buy-or-sell-or-hold-11798518938567.html",
-          "source": "livemint",
-          "pubDate": "2026-12-29T10:09:17+05:30",
-          "sentiment": {
-            "label": "Negative",
-            "score": -0.333
-          }
-        },
-        {
           "title": "[NSE] General Updates",
           "summary": "Cyient Dlm Limited has informed the Exchange about General Updates",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -509,17 +498,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
-          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
-          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
-          "source": "moneycontrol",
-          "pubDate": "2024-04-23T17:56:47+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -581,22 +559,22 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
+          "title": "[NSE] Updates",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Cessation of proposed joint venture arrangement with HKC Overseas Limited.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-17T13:52:33+00:00",
+          "pubDate": "2026-12-29T19:16:29+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
           }
         },
         {
-          "title": "[NSE] Copy of Newspaper Publication",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Copy of Newspaper Publication regarding the completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility",
+          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
-          "pubDate": "2026-12-08T15:01:45+00:00",
+          "pubDate": "2026-12-17T13:52:33+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -917,6 +895,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "IKIO Technologies Limited has informed the Exchange about Investors/Analysts meet   Outcome dated 29.12.2026",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-29T17:14:01+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Trading Window",
           "summary": "IKIO Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -926,17 +915,6 @@
             "label": "Negative",
             "score": -1.0
           }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "IKIO Technologies Limited has informed the Exchange about Intimation for Schedule of Investor Meet dated 30th December, 2026",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-24T15:27:40+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -945,6 +923,17 @@
       "name": "JSW Infrastructure",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Trading Window",
+          "summary": "JSW Infrastructure Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-29T17:00:07+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
         {
           "title": "[NSE] General Updates",
           "summary": "JSW Infrastructure Limited has informed the Exchange about ESG Rating by S&P Global",
@@ -976,17 +965,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] Bagging/Receiving of orders/contracts",
-          "summary": "JSW Infrastructure Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-09T12:41:08+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -1229,6 +1207,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Trading Window",
+          "summary": "Saksoft Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-29T17:21:35+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "Cybersecurity stocks surge up to 70% in one month but analysts feel the party is just getting started. What’s ahead in 2027?",
           "summary": "Cybersecurity stocks surged over the past month even as the Sensex and Nifty slipped 1%. Quick Heal climbed 62%, eMudhra advanced 67%, and Saksoft and iValue gained. Analysts cite digitisation, cloud adoption, regulation and AI-driven threats as driv…",
           "link": "https://economictimes.indiatimes.com/markets/stocks/news/cybersecurity-stocks-surge-up-to-70-in-one-month-but-analysts-feel-the-party-is-just-getting-started-whats-ahead-in-2027/articleshow/137129602.cms",
@@ -1280,6 +1269,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Trading Window",
+          "summary": "Tvs Supply Chain Solutions Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-29T16:04:43+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Arrangements for strategic, technical, manufacturing, or marketing tie up",
           "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about approval of Business Collaboration Agreement",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1321,17 +1321,6 @@
           "sentiment": {
             "label": "Positive",
             "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Analysts/Institutional Investor Meet/Con. Call Updates",
-          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Schedule of Institutional Investor meet to be held on 15th December, 2026",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-09T16:30:30+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
           }
         }
       ]
