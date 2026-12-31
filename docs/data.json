@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T20:01:28.883525+00:00",
+  "fetchedAt": "2026-12-31T10:08:20.041118+00:00",
   "tickerCount": 32,
-  "articleCount": 111,
+  "articleCount": 110,
   "overview": {
-    "positive": 17,
-    "negative": 26,
-    "neutral": 68
+    "positive": 19,
+    "negative": 28,
+    "neutral": 63
   },
   "stocks": [
     {
@@ -287,6 +287,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
+          "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy India, and Coforge.",
+          "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
+          "source": "livemint",
+          "pubDate": "2026-12-31T15:00:54+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Press Release",
           "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 30, 2026, titled \"Coforge expands CXNova with hyperspecialized AI Agents to accelerate digital experience design\".",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -304,6 +315,17 @@
       "name": "Persistent Systems",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
+          "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy India, and Coforge.",
+          "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
+          "source": "livemint",
+          "pubDate": "2026-12-31T15:00:54+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
         {
           "title": "[NSE] Appointment",
           "summary": "Persistent Systems Limited has informed the Exchange regarding Appointment of  Reappointment of Ms. Avani Davda as Non- Executive Independent Director of the company w.e.f. December 28, 2026.",
@@ -424,14 +446,14 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you buy the dip?",
-          "summary": "EMS stocks, including Cyient DLM, Kaynes Technology, Dixon Technologies and Syrma SGS, have come under heavy selling pressure, with some falling as much as 33% in three sessions. The selloff was triggered by Cyient DLM cutting its FY27 revenue, profi…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/explained-why-dixon-tech-cyient-dlm-kaynes-other-ems-stocks-crashed-up-to-33-in-3-days-should-you-buy-the-dip/articleshow/137159205.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-30T10:46:48+05:30",
+          "title": "[NSE] Trading Window",
+          "summary": "Cyient Dlm Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-31T12:59:02+00:00",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
+            "label": "Negative",
+            "score": -1.0
           }
         },
         {
@@ -468,14 +490,14 @@
           }
         },
         {
-          "title": "[NSE] Press Release",
-          "summary": "Cyient Dlm Limited has informed the Exchange regarding a press release dated November 14, 2026, titled \"Please find the  enclosed press release on Hindustan Shipyard Limited Signing an MOU \".",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-11-14T11:00:46+00:00",
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0
+            "label": "Positive",
+            "score": 1.0
           }
         }
       ]
@@ -485,6 +507,17 @@
       "name": "DCX Systems",
       "exchange": "NSE",
       "articles": [
+        {
+          "title": "[NSE] Copy of Newspaper Publication",
+          "summary": "DCX Systems Limited has informed the Exchange about Copy of Newspaper Publication of Postal Ballot Notice",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-31T13:07:55+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
         {
           "title": "[NSE] Shareholders meeting",
           "summary": "Dcx Systems Limited has informed the Exchange regarding Notice of Postal Ballot",
@@ -537,6 +570,28 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Updates",
+          "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding 'ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026'.",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-31T12:41:28+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
+          "title": "Dixon Tech shares recover 3% but Motilal Oswal cuts target price after JV termination with China's HKC. What is it seeing?",
+          "summary": "Dixon Technologies shares rebounded over 3% after falling 6% following the termination of its proposed display manufacturing JV with HKC due to pending regulatory approvals. Motilal Oswal and Nuvama retained Buy ratings but reduced target prices and …",
+          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-tech-shares-recover-3-but-motilal-oswal-cuts-target-price-after-jv-termination-with-chinas-hkc-what-is-it-seeing/articleshow/137191330.cms",
+          "source": "economictimes.indiatimes",
+          "pubDate": "2026-12-31T12:27:00+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Trading Window",
           "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -553,50 +608,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-30T10:00:57+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
-        },
-        {
-          "title": "Dixon Tech share price: How to trade stock after a 12% fall erodes Rs 9,000 crore in wealth in one day?",
-          "summary": "Dixon Technologies India shares fell as much as 12% to Rs 10,651 on the BSE after the company terminated its proposed joint venture with HKC Overseas. Key conditions required to complete the transaction remained unmet and were unlikely to be fulfille…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-tech-share-price-how-to-trade-stock-after-a-12-fall-erodes-rs-9000-crore-in-wealth-in-one-day/articleshow/137159509.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-30T11:01:10+05:30",
-          "sentiment": {
-            "label": "Negative",
-            "score": -1.0
-          }
-        },
-        {
-          "title": "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you buy the dip?",
-          "summary": "EMS stocks, including Cyient DLM, Kaynes Technology, Dixon Technologies and Syrma SGS, have come under heavy selling pressure, with some falling as much as 33% in three sessions. The selloff was triggered by Cyient DLM cutting its FY27 revenue, profi…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/explained-why-dixon-tech-cyient-dlm-kaynes-other-ems-stocks-crashed-up-to-33-in-3-days-should-you-buy-the-dip/articleshow/137159205.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-30T10:46:48+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
-          }
-        },
-        {
-          "title": "Dixon Tech shares crash 10% after JV termination with China's HKC; firm set to go solo",
-          "summary": "Dixon Technologies has mutually terminated its proposed joint venture with Hong Kong-based HKC Overseas Limited as key conditions for completing the deal remained unmet and were unlikely to be fulfilled by the December 31, 2026 deadline. The share su…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-tech-shares-in-focus-after-terminating-jv-with-hkc-firm-set-to-go-solo/articleshow/137157330.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-30T09:02:54+05:30",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
-          }
-        },
-        {
-          "title": "[NSE] Updates",
-          "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding Cessation of proposed joint venture arrangement with HKC Overseas Limited.",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-29T19:16:29+00:00",
           "sentiment": {
             "label": "Neutral",
             "score": 0
@@ -775,6 +786,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Trading Window",
+          "summary": "Electronics Mart India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-31T14:07:18+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Commencement of commercial production/operations",
           "summary": "Electronics Mart India Limited has informed the Exchange about Commencement of commercial production/operations",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -795,17 +817,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "Electronics Mart India Limited has informed the Exchange about the detailed information on the incorporation of Joint-Venture/Associate Company - BYSK Retail Private Limited and the investment made th",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-07T13:38:47+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
         }
       ]
     },
@@ -814,17 +825,6 @@
       "name": "Garden Reach Shipbuilders",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: Best defence stock to buy? Experts views, target, SL",
-          "summary": "HAL vs BEL vs Bharat Dynamics vs GRSE vs Mazagon Dock Shipbuilders: According to experts, GRSE shares are available at the cheapest valuations followed by Mazagon Dock, HAL, and BEL",
-          "link": "https://www.livemint.com/market/stock-market-news/hal-vs-bel-vs-bharat-dynamics-vs-grse-vs-mazagon-dock-shipbuilders-best-defence-stock-to-buy-experts-views-target-sl-11798616805848.html",
-          "source": "livemint",
-          "pubDate": "2026-12-30T14:20:06+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Trading Window",
           "summary": "Garden Reach Shipbuilders & Engineers Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
@@ -1048,6 +1048,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Trading Window",
+          "summary": "Nazara Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2026-12-31T11:49:36+00:00",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Updates",
           "summary": "Nazara Technologies Limited informs the Exchange regarding Disclosure under Regulation 30 of the SEBI (LODR) Regulations, 2015 - Update.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1090,17 +1101,6 @@
             "label": "Neutral",
             "score": 0
           }
-        },
-        {
-          "title": "[NSE] Resignation of Director/KMP/SMP",
-          "summary": "Nazara Technologies Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-19T20:40:26+00:00",
-          "sentiment": {
-            "label": "Neutral",
-            "score": 0
-          }
         }
       ]
     },
@@ -1110,14 +1110,14 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term",
-          "summary": "Rahul Ghose has said that Nifty has a crucial support in the range of 24,800 to 24,700 zone. If Nifty slips below this range, selling may intensify. The expert has also recommended 3 stocks to buy tomorrow for short term: HFCL, Netweb Technologies, B…",
-          "link": "https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html",
+          "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
+          "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy India, and Coforge.",
+          "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
           "source": "livemint",
-          "pubDate": "2026-12-30T18:28:01+05:30",
+          "pubDate": "2026-12-31T15:00:54+05:30",
           "sentiment": {
-            "label": "Neutral",
-            "score": 0.0
+            "label": "Positive",
+            "score": 1.0
           }
         },
         {
@@ -1171,17 +1171,6 @@
       "name": "PG Electroplast",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-          "summary": "Four Nifty500 stocks, including Yes Bank, eClerx Services, PG Electroplast and Emami, gained over 1.5% and closed above their respective 200-day moving averages on December 28, according to StockEdge's technical scan data. The breakout signals a pote…",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-29T08:23:34+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Adoption of new line(s) of business",
           "summary": "PG Electroplast Limited has informed the Exchange about Adoption of new line(s) of business",
