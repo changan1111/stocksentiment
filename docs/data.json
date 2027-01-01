@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T20:23:23.957751+00:00",
+  "fetchedAt": "2027-01-01T10:38:53.909651+00:00",
   "tickerCount": 32,
-  "articleCount": 112,
+  "articleCount": 109,
   "overview": {
-    "positive": 19,
-    "negative": 28,
-    "neutral": 65
+    "positive": 14,
+    "negative": 29,
+    "neutral": 66
   },
   "stocks": [
     {
@@ -105,6 +105,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] General Updates",
+          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Commencement Of Commercial Production By Ramkrishna Titagarh Rail Wheels Limited, Joint Venture Of The Company",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2027-01-01T11:10:20+00:00",
+          "sentiment": {
+            "label": "Neutral",
+            "score": 0
+          }
+        },
+        {
           "title": "[NSE] Trading Window",
           "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -124,17 +135,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "[NSE] General Updates",
-          "summary": "TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Activation of Comprehensive Annual Maintenance Contract for Pune Metro Rail Project",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-01T21:25:18+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         }
       ]
@@ -309,17 +309,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
-          "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy India, and Coforge.",
-          "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
-          "source": "livemint",
-          "pubDate": "2026-12-31T15:00:54+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] Press Release",
           "summary": "Coforge Limited has informed the Exchange regarding a press release dated December 30, 2026, titled \"Coforge expands CXNova with hyperspecialized AI Agents to accelerate digital experience design\".",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -337,17 +326,6 @@
       "name": "Persistent Systems",
       "exchange": "NSE",
       "articles": [
-        {
-          "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
-          "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy India, and Coforge.",
-          "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
-          "source": "livemint",
-          "pubDate": "2026-12-31T15:00:54+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
         {
           "title": "[NSE] Appointment",
           "summary": "Persistent Systems Limited has informed the Exchange regarding Appointment of  Reappointment of Ms. Avani Davda as Non- Executive Independent Director of the company w.e.f. December 28, 2026.",
@@ -510,6 +488,17 @@
             "label": "Neutral",
             "score": 0
           }
+        },
+        {
+          "title": "Cyient DLM#39;s profit after tax in FY24 surges 93%",
+          "summary": "For the full year, the company#39;s revenue stood at Rs 1,192 crore, which was 43.2 percent higher compared to the same period of the past financial year",
+          "link": "https://www.moneycontrol.com/news/business/cyient-dlm39s-profit-after-taxfy24-surges-93_17532091.html",
+          "source": "moneycontrol",
+          "pubDate": "2024-04-23T17:56:47+05:30",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
         }
       ]
     },
@@ -581,6 +570,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
+          "summary": "Dixon Technologies shares have fallen over 12 per cent in a month. After the HKC JV called off, HDFC Securities has cut its target price and retained its ‘reduce’ rating.",
+          "link": "https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html",
+          "source": "livemint",
+          "pubDate": "2027-01-01T15:46:39+05:30",
+          "sentiment": {
+            "label": "Negative",
+            "score": -1.0
+          }
+        },
+        {
           "title": "[NSE] Updates",
           "summary": "Dixon Technologies (India) Limited has informed the Exchange regarding 'ESG Rating assigned by NSE Sustainability Ratings & Analytics Limited for FY 2026'.",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -589,17 +589,6 @@
           "sentiment": {
             "label": "Neutral",
             "score": 0
-          }
-        },
-        {
-          "title": "Dixon Tech shares recover 3% but Motilal Oswal cuts target price after JV termination with China's HKC. What is it seeing?",
-          "summary": "Dixon Technologies shares rebounded over 3% after falling 6% following the termination of its proposed display manufacturing JV with HKC due to pending regulatory approvals. Motilal Oswal and Nuvama retained Buy ratings but reduced target prices and …",
-          "link": "https://economictimes.indiatimes.com/markets/stocks/news/dixon-tech-shares-recover-3-but-motilal-oswal-cuts-target-price-after-jv-termination-with-chinas-hkc-what-is-it-seeing/articleshow/137191330.cms",
-          "source": "economictimes.indiatimes",
-          "pubDate": "2026-12-31T12:27:00+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
           }
         },
         {
@@ -950,17 +939,6 @@
           }
         },
         {
-          "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
-          "summary": "IKIO Technologies shares rose 8.01% to  ₹167.80 on December 31, 2026, amid higher trading activity. The company reported Q2 FY27 revenue growth of 27% and PAT growth of 18%, while expanding manufacturing capacity and international business.",
-          "link": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
-          "source": "livemint",
-          "pubDate": "2026-12-31T18:30:00+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] Trading Window",
           "summary": "IKIO Technologies Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1132,17 +1110,6 @@
       "exchange": "NSE",
       "articles": [
         {
-          "title": "Best AI stocks to buy in India: Netweb, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy, Coforge",
-          "summary": "Best AI stocks to buy in India: Market expert Pradip Halder has recommended 7 AI stocks to buy in India for long term: Netweb Technologies, Persistent Systems, TCS, Anant Raj, Techno Electric, Hitachi Energy India, and Coforge.",
-          "link": "https://www.livemint.com/market/stock-market-news/best-ai-stocks-to-buy-in-india-netweb-persistent-systems-tcs-anant-raj-techno-electric-hitachi-energy-coforge-11798705907440.html",
-          "source": "livemint",
-          "pubDate": "2026-12-31T15:00:54+05:30",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
           "title": "[NSE] Trading Window",
           "summary": "Netweb Technologies India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1313,6 +1280,17 @@
       "exchange": "NSE",
       "articles": [
         {
+          "title": "[NSE] Amalgamation/Merger",
+          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Intimation of the Effective Date of the Scheme of Amalgamation",
+          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "source": "nseindia",
+          "pubDate": "2027-01-01T16:04:11+00:00",
+          "sentiment": {
+            "label": "Positive",
+            "score": 1.0
+          }
+        },
+        {
           "title": "[NSE] Trading Window",
           "summary": "Tvs Supply Chain Solutions Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
@@ -1351,17 +1329,6 @@
           "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
           "source": "nseindia",
           "pubDate": "2026-12-17T17:59:47+00:00",
-          "sentiment": {
-            "label": "Positive",
-            "score": 1.0
-          }
-        },
-        {
-          "title": "[NSE] Amalgamation/Merger",
-          "summary": "TVS Supply Chain Solutions Limited has informed the Exchange about Corrigendum to the order of the NCLT, Bengaluru Bench sanctioning the Scheme of Amalgamation",
-          "link": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
-          "source": "nseindia",
-          "pubDate": "2026-12-15T16:48:02+00:00",
           "sentiment": {
             "label": "Positive",
             "score": 1.0
